@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>دعوى نفقة — مكتب ريادة</title>
+<meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="stylesheet" href="style.css">
+<script src="gate.js"></script>
+</head>
+<body data-tpl="family-alimony">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
+    <nav class="mainnav">
+      <a href="index.html">النماذج</a>
+      <a href="clients.html">العملاء</a>
+    </nav>
+  </div>
+</header>
+<main class="page">
+  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">دعوى نفقة</span></div>
+  <section class="form-panel no-print" id="formPanel"></section>
+  <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn" type="button" onclick="window.print()">طباعة</button>
+    <button class="btn ghost" type="button" onclick="window.print()">تحميل PDF</button>
+  </div>
+  <article class="doc" id="doc"></article>
+</main>
+<footer class="site-foot">
+  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+</footer>
+<script>window.TEMPLATES=[{"id":"family-alimony","title":"دعوى نفقة","cat":"family","desc":"مطالبة بنفقة زوجية أو نفقة أولاد مع تحديد المبلغ والمتأخرات.","keywords":"نفقة زوجية نفقة أولاد متأخرات محكمة أسرة إعالة","fields":[{"k":"court_name","label":"محكمة الأسرة","group":"بيانات الدعوى"},{"k":"plaintiff_name","label":"اسم المدعية","group":"الأطراف"},{"k":"plaintiff_address","label":"عنوان المدعية","group":"الأطراف"},{"k":"plaintiff_nid","label":"الرقم القومي للمدعية","group":"الأطراف"},{"k":"defendant_name","label":"اسم المدعى عليه","group":"الأطراف"},{"k":"defendant_address","label":"عنوان المدعى عليه","group":"الأطراف"},{"k":"defendant_work","label":"عمل المدعى عليه ومصدر رزقه","group":"الأطراف"},{"k":"alimony_type","label":"نوع النفقة","group":"موضوع الدعوى","type":"select","options":["نفقة زوجية","نفقة أولاد","نفقة زوجية ونفقة أولاد","أجر مسكن وحضانة"]},{"k":"amount","label":"المبلغ المطلوب شهريًا","group":"موضوع الدعوى"},{"k":"from_date","label":"تاريخ استحقاق النفقة","group":"موضوع الدعوى"},{"k":"children","label":"الأولاد وأعمارهم (إن وجدوا)","group":"موضوع الدعوى","type":"textarea","wide":true},{"k":"facts","label":"الوقائع","group":"موضوع الدعوى","type":"textarea","wide":true},{"k":"requests","label":"الطلبات","group":"الطلبات","type":"textarea","wide":true},{"k":"lawyer_name","label":"اسم المحامي","group":"الطلبات"},{"k":"date_text","label":"تاريخ العريضة","group":"الطلبات"}],"body":"\n<p class=\"center\"><strong>عريضة دعوى نفقة</strong></p>\n\n<p>إلى السيد الأستاذ/ رئيس <strong>{{court_name}}</strong>.</p>\n\n<h2>أولًا: الأطراف</h2>\n<p><strong>المدعية:</strong> السيدة/ {{plaintiff_name}}، المقيمة في {{plaintiff_address}}، الحاملة للرقم القومي {{plaintiff_nid}}.</p>\n<p><strong>المدعى عليه:</strong> السيد/ {{defendant_name}}، المقيم في {{defendant_address}}، ويعمل بـ{{defendant_work}}.</p>\n\n<h2>ثانيًا: موضوع الدعوى</h2>\n<p>تطالب المدعية بـ<strong>{{alimony_type}}</strong>، بمبلغ <strong>{{amount}}</strong> شهريًا، اعتبارًا من {{from_date}}.</p>\n<p>الأولاد: {{children}}</p>\n\n<h2>ثالثًا: الوقائع</h2>\n<p>{{facts}}</p>\n\n<h2>رابعًا: الأساس القانوني</h2>\n<p>وحيث إن النفقة من الحقوق المقررة شرعًا وقانونًا للمستحقين، وتُقدَّر بحسب حال المنفق ويساره وحاجة المنفق عليه، وحيث إن المدعى عليه قادر على الأداء ويمتنع عن الوفاء بالتزامه، فإن المدعية تستحق النفقة المطلوبة.</p>\n<p>وحيث إن القانون قد نظم النفقة الزوجية ونفقة الأولاد وأجر المسكن والحضانة وإجراءات تقديرها وتحصيلها، فإن الدعوى مقامة استنادًا إلى أحكام قانون الأحوال الشخصية والقوانين المعدلة له.</p>\n\n<h2>خامسًا: الطلبات</h2>\n<p>{{requests}}</p>\n<p>ولأجل ذلك يُطلب: قبول الدعوى شكلًا، وفي الموضوع بإلزام المدعى عليه بأداء {{alimony_type}} بمبلغ {{amount}} شهريًا اعتبارًا من {{from_date}}، مع المتأخرات والمصاريف وأتعاب المحاماة.</p>\n\n<p>مقدمه المحامي/ <strong>{{lawyer_name}}</strong> — بتاريخ {{date_text}}.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">المدعية</span>{{plaintiff_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المحامي</span>{{lawyer_name}}</div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>قانون الأحوال الشخصية والقوانين المعدلة له: النفقة الزوجية ونفقة الأولاد وأجر المسكن والحضانة.</li>\n    <li>ملاحظة: تُرفق مستندات الحالة المادية والاجتماعية، ويجوز طلب تقدير النفقة مؤقتًا قبل الفصل في الموضوع بحسب ما تقرره المحكمة.</li>\n  </ul>\n</div>"}];</script>
+<script src="site.js"></script>
+</body>
+</html>

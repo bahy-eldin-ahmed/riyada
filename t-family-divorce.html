@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>عريضة طلاق — مكتب ريادة</title>
+<meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="stylesheet" href="style.css">
+<script src="gate.js"></script>
+</head>
+<body data-tpl="family-divorce">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
+    <nav class="mainnav">
+      <a href="index.html">النماذج</a>
+      <a href="clients.html">العملاء</a>
+    </nav>
+  </div>
+</header>
+<main class="page">
+  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عريضة طلاق</span></div>
+  <section class="form-panel no-print" id="formPanel"></section>
+  <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn" type="button" onclick="window.print()">طباعة</button>
+    <button class="btn ghost" type="button" onclick="window.print()">تحميل PDF</button>
+  </div>
+  <article class="doc" id="doc"></article>
+</main>
+<footer class="site-foot">
+  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+</footer>
+<script>window.TEMPLATES=[{"id":"family-divorce","title":"عريضة طلاق","cat":"family","desc":"دعوى طلاق للضرر أو خلع مع بيان الأسباب والطلبات.","keywords":"طلاق خلع ضرر زوجة زوج محكمة أسرة","fields":[{"k":"court_name","label":"محكمة الأسرة","group":"بيانات الدعوى"},{"k":"wife_name","label":"اسم الزوجة (المدعية)","group":"الأطراف"},{"k":"wife_address","label":"عنوان الزوجة","group":"الأطراف"},{"k":"wife_nid","label":"الرقم القومي للزوجة","group":"الأطراف"},{"k":"husband_name","label":"اسم الزوج (المدعى عليه)","group":"الأطراف"},{"k":"husband_address","label":"عنوان الزوج","group":"الأطراف"},{"k":"marriage_date","label":"تاريخ الزواج","group":"موضوع الدعوى"},{"k":"marriage_doc","label":"رقم وثيقة الزواج","group":"موضوع الدعوى"},{"k":"claim_type","label":"نوع الدعوى","group":"موضوع الدعوى","type":"select","options":["طلاق للضرر","خلع","طلاق للهجر","طلاق لعدم الإنفاق"]},{"k":"facts","label":"الوقائع وأوجه الضرر","group":"موضوع الدعوى","type":"textarea","wide":true},{"k":"requests","label":"الطلبات","group":"الطلبات","type":"textarea","wide":true},{"k":"lawyer_name","label":"اسم المحامي","group":"الطلبات"},{"k":"date_text","label":"تاريخ العريضة","group":"الطلبات"}],"body":"\n<p class=\"center\"><strong>عريضة دعوى طلاق</strong></p>\n\n<p>إلى السيد الأستاذ/ رئيس <strong>{{court_name}}</strong>.</p>\n\n<h2>أولًا: الأطراف</h2>\n<p><strong>المدعية:</strong> السيدة/ {{wife_name}}، المقيمة في {{wife_address}}، الحاملة للرقم القومي {{wife_nid}}.</p>\n<p><strong>المدعى عليه:</strong> السيد/ {{husband_name}}، المقيم في {{husband_address}}.</p>\n\n<h2>ثانيًا: موضوع الدعوى</h2>\n<p>تزوجت المدعية بالمدعى عليه بتاريخ {{marriage_date}}، بموجب وثيقة الزواج رقم {{marriage_doc}}، وقد استحالت العشرة بينهما للأسباب المبينة في الوقائع، وتطلب المدعية الحكم بـ: <strong>{{claim_type}}</strong>.</p>\n\n<h2>ثالثًا: الوقائع</h2>\n<p>{{facts}}</p>\n\n<h2>رابعًا: الأساس القانوني</h2>\n<p>وحيث إن الشريعة الإسلامية هي المصدر الرئيسي للتشريع، وحيث إن القانون قد نظم حالات الطلاق والتفريق وما يترتب عليها من آثار، فإن الدعوى مقامة استنادًا إلى أحكام قانون الأحوال الشخصية والقوانين المعدلة له.</p>\n<p>وإذا كانت الدعوى دعوى خلع، فإن المادة 20 من القانون رقم 1 لسنة 2000 تجيز للزوجين أن يتراضيا على الخلع، فإن لم يتراضيا وأقامت الزوجة دعواها بطلبه وافتدت نفسها وخالعت زوجها بالتنازل عن جميع حقوقها المالية الشرعية وردّت عليه الصداق الذي أعطاه لها، حكمت المحكمة بتطليقها عليه، ولا تحكم المحكمة بالتطليق للخلع إلا بعد محاولة الصلح بين الزوجين وندبها لحكمين.</p>\n\n<h2>خامسًا: الطلبات</h2>\n<p>{{requests}}</p>\n<p>ولأجل ذلك يُطلب: قبول الدعوى شكلًا، وفي الموضوع بالحكم بـ{{claim_type}}، وما يترتب عليه من آثار قانونية، مع إلزام المدعى عليه بالمصاريف وأتعاب المحاماة.</p>\n\n<p>مقدمه المحامي/ <strong>{{lawyer_name}}</strong> — بتاريخ {{date_text}}.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">المدعية</span>{{wife_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المحامي</span>{{lawyer_name}}</div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 20 من القانون رقم 1 لسنة 2000: الخلع والتفريق بالتراضى أو بالدعوى وردّ الصداق ومحاولة الصلح.</li>\n    <li>قانون الأحوال الشخصية والقوانين المعدلة له: حالات الطلاق والتفريق وآثارها.</li>\n    <li>ملاحظة: تُراعى إجراءات محاولة الصلح وندب الحكمين، وقد يلزم تقديم مستندات (وثيقة الزواج، إثبات الحالة، إعلانات).</li>\n  </ul>\n</div>"}];</script>
+<script src="site.js"></script>
+</body>
+</html>

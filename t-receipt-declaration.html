@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>إقرار باستلام مبلغ — مكتب ريادة</title>
+<meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="stylesheet" href="style.css">
+<script src="gate.js"></script>
+</head>
+<body data-tpl="receipt-declaration">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
+    <nav class="mainnav">
+      <a href="index.html">النماذج</a>
+      <a href="clients.html">العملاء</a>
+    </nav>
+  </div>
+</header>
+<main class="page">
+  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">إقرار باستلام مبلغ</span></div>
+  <section class="form-panel no-print" id="formPanel"></section>
+  <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn" type="button" onclick="window.print()">طباعة</button>
+    <button class="btn ghost" type="button" onclick="window.print()">تحميل PDF</button>
+  </div>
+  <article class="doc" id="doc"></article>
+</main>
+<footer class="site-foot">
+  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+</footer>
+<script>window.TEMPLATES=[{"id":"receipt-declaration","title":"إقرار باستلام مبلغ","cat":"poa","desc":"إقرار كتابي باستلام مبلغ نقدي وتحديد سببه وطريقة الوفاء.","keywords":"إقرار استلام مبلغ سداد دين مخالصة إيصال","parties":[{"key":"declarant","label":"المقر","map":{"name":"declarant_name","capacity":"declarant_capacity","nid":"declarant_nid","address":"declarant_address","phone":"declarant_phone"}}],"fields":[{"k":"city","label":"مكان التحرير","group":"ديباجة الإقرار"},{"k":"day_name","label":"يوم التحرير","group":"ديباجة الإقرار"},{"k":"date_text","label":"تاريخ التحرير","group":"ديباجة الإقرار"},{"k":"declarant_name","label":"اسم المقر","group":"المقر"},{"k":"declarant_capacity","label":"صفة المقر","group":"المقر"},{"k":"declarant_nid","label":"الرقم القومي للمقر","group":"المقر"},{"k":"declarant_address","label":"عنوان المقر","group":"المقر"},{"k":"declarant_phone","label":"تليفون المقر","group":"المقر"},{"k":"payer_name","label":"اسم من سلّم المبلغ","group":"موضوع الإقرار"},{"k":"amount","label":"المبلغ المستلم (رقمًا)","group":"موضوع الإقرار"},{"k":"amount_words","label":"المبلغ (كتابة)","group":"موضوع الإقرار"},{"k":"reason","label":"سبب الاستلام","group":"موضوع الإقرار","ph":"سداد دين / ثمن مبيع / تعويض"},{"k":"pay_method","label":"طريقة الاستلام","group":"موضوع الإقرار","type":"select","options":["نقدًا","تحويل بنكي","شيك","بموجب محضر جلسة"]},{"k":"remaining","label":"المتبقي بعد هذا السداد (إن وجد)","group":"موضوع الإقرار"},{"k":"notes","label":"ملاحظات","group":"موضوع الإقرار","type":"textarea","wide":true},{"k":"court_city","label":"مدينة المحكمة المختصة","group":"الاختصاص"},{"k":"witness1","label":"الشاهد الأول","group":"التوقيعات"},{"k":"witness2","label":"الشاهد الثاني","group":"التوقيعات"}],"body":"\n<p>إنه في يوم <strong>{{day_name}}</strong> الموافق <strong>{{date_text}}</strong>، تحرر هذا الإقرار بمدينة <strong>{{city}}</strong> من:</p>\n\n<p class=\"party\"><strong>السيد/ {{declarant_name}}</strong>، {{declarant_capacity}}، المقيم في {{declarant_address}}، الحامل للرقم القومي {{declarant_nid}}، وهاتفه {{declarant_phone}}، ويُشار إليه بـ«<strong>المقر</strong>».</p>\n\n<h2>التمهيد</h2>\n<p>بموجب هذا المحرر، يقر المقر إقرارًا نهائيًا لا رجوع فيه بما يلي:</p>\n\n<h2>البند الأول: الاستلام</h2>\n<p>أقر المقر بأنه استلم من السيد/ {{payer_name}} مبلغ <strong>{{amount}} جنيهًا مصريًا</strong> (فقط {{amount_words}} جنيهًا مصريًا لا غير)، وذلك عن طريق: {{pay_method}}.</p>\n\n<h2>البند الثاني: سبب الاستلام</h2>\n<p>سبب الاستلام: {{reason}}. ويُعد هذا الإقرار مخالصة عن المبلغ المذكور فقط، ولا يمس ما عداه من حقوق أو مستحقات.</p>\n\n<h2>البند الثالث: المتبقي</h2>\n<p>المتبقي في ذمة من سلّم المبلغ بعد هذا السداد: {{remaining}}.</p>\n\n<h2>البند الرابع: بيانات إضافية</h2>\n<p>{{notes}}</p>\n\n<h2>البند الخامس: أثر الإقرار</h2>\n<p>يقر المقر بأن هذا الإقرار صادر عن إرادة حرة خالية من الإكراه أو الغلط أو التدليس، وأنه كامل الأهلية، وأنه لا يجوز له الرجوع فيه أو الطعن فيه إلا وفقًا للقواعد التي يقررها القانون. ويُعد الإقرار حجة على المقر بما ورد فيه.</p>\n<p>وإذا تأخر من سلّم المبلغ في سداد المتبقي في ميعاده استحق عنه المقر الفوائد القانونية المقررة في المادة 226 من القانون المدني من تاريخ المطالبة حتى تاريخ السداد.</p>\n\n<h2>البند السادس: القانون الواجب التطبيق والاختصاص</h2>\n<p>تسري على هذا الإقرار أحكام القانون المصري، وتختص محاكم <strong>{{court_city}}</strong> بنظر أي نزاع ينشأ عن تفسيره أو تنفيذه.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">المقر</span>{{declarant_name}}</div>\n  <div class=\"sig\"><span class=\"role\">الشاهد الأول</span>{{witness1}}</div>\n</div>\n<div class=\"witness\">\n  <div class=\"sig-grid\">\n    <div class=\"sig\"><span class=\"role\">الشاهد الثاني</span>{{witness2}}</div>\n    <div class=\"sig\"><span class=\"role\">التاريخ</span>{{date_text}}</div>\n  </div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 226 من القانون المدني: الفوائد القانونية عند تأخر الوفاء بمبلغ من النقود.</li>\n    <li>المادة 223 من القانون المدني: جواز تحديد التعويض اتفاقًا في حالة الإخلال.</li>\n    <li>المادة 148 من القانون المدني: تنفيذ العقد بحسن النية، ويشمل ذلك ما يقرره المقر من التزامات.</li>\n    <li>ملاحظة: يُستحسن توثيق الإقرار إذا كان متعلقًا بمبلغ كبير أو بحق قابل للتنازل عنه.</li>\n  </ul>\n</div>"}];</script>
+<script src="site.js"></script>
+</body>
+</html>

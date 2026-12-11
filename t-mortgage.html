@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>عقد رهن — مكتب ريادة</title>
+<meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="stylesheet" href="style.css">
+<script src="gate.js"></script>
+</head>
+<body data-tpl="mortgage">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
+    <nav class="mainnav">
+      <a href="index.html">النماذج</a>
+      <a href="clients.html">العملاء</a>
+    </nav>
+  </div>
+</header>
+<main class="page">
+  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عقد رهن</span></div>
+  <section class="form-panel no-print" id="formPanel"></section>
+  <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn" type="button" onclick="window.print()">طباعة</button>
+    <button class="btn ghost" type="button" onclick="window.print()">تحميل PDF</button>
+  </div>
+  <article class="doc" id="doc"></article>
+</main>
+<footer class="site-foot">
+  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+</footer>
+<script>window.TEMPLATES=[{"id":"mortgage","title":"عقد رهن","cat":"civil","desc":"رهن عقار رهنًا رسميًا أو منقول رهنًا حيازيًا ضمانًا لدين.","keywords":"رهن عقار منقول ضمان دين اختصاص مرتهن حبس","parties":[{"key":"debtor","label":"الراهن (الطرف الأول)","map":{"name":"debtor_name","capacity":"debtor_capacity","nid":"debtor_nid","address":"debtor_address","phone":"debtor_phone"}},{"key":"creditor","label":"المرتهن (الطرف الثاني)","map":{"name":"creditor_name","capacity":"creditor_capacity","nid":"creditor_nid","address":"creditor_address","phone":"creditor_phone"}}],"fields":[{"k":"city","label":"مكان تحرير العقد","group":"ديباجة العقد"},{"k":"day_name","label":"يوم التحرير","group":"ديباجة العقد"},{"k":"date_text","label":"تاريخ التحرير","group":"ديباجة العقد"},{"k":"debtor_name","label":"اسم الراهن","group":"الطرف الأول"},{"k":"debtor_capacity","label":"صفة الراهن","group":"الطرف الأول"},{"k":"debtor_nid","label":"الرقم القومي للراهن","group":"الطرف الأول"},{"k":"debtor_address","label":"عنوان الراهن","group":"الطرف الأول"},{"k":"debtor_phone","label":"تليفون الراهن","group":"الطرف الأول"},{"k":"creditor_name","label":"اسم المرتهن","group":"الطرف الثاني"},{"k":"creditor_capacity","label":"صفة المرتهن","group":"الطرف الثاني"},{"k":"creditor_nid","label":"الرقم القومي للمرتهن","group":"الطرف الثاني"},{"k":"creditor_address","label":"عنوان المرتهن","group":"الطرف الثاني"},{"k":"creditor_phone","label":"تليفون المرتهن","group":"الطرف الثاني"},{"k":"kind","label":"نوع الرهن","group":"محل الرهن والدين","type":"select","options":["رهن رسمي لعقار","رهن حيازي لمنقول"]},{"k":"asset_desc","label":"وصف المال المرهون","group":"محل الرهن والدين","type":"textarea","wide":true},{"k":"asset_value","label":"قيمة المال المرهون","group":"محل الرهن والدين"},{"k":"debt_amount","label":"مبلغ الدين المضمون","group":"محل الرهن والدين"},{"k":"debt_due","label":"تاريخ استحقاق الدين","group":"محل الرهن والدين"},{"k":"debt_cause","label":"سبب الدين","group":"محل الرهن والدين","ph":"قرض / ثمن بيع / التزام تعاقدي"},{"k":"court_city","label":"مدينة المحكمة المختصة","group":"الاختصاص"},{"k":"witness1","label":"الشاهد الأول","group":"التوقيعات"},{"k":"witness2","label":"الشاهد الثاني","group":"التوقيعات"}],"body":"\n<p>إنه في يوم <strong>{{day_name}}</strong> الموافق <strong>{{date_text}}</strong>، تحرر هذا العقد بمدينة <strong>{{city}}</strong> بين كل من:</p>\n\n<p class=\"party\"><strong>أولًا: السيد/ {{debtor_name}}</strong>، {{debtor_capacity}}، المقيم في {{debtor_address}}، الحامل للرقم القومي {{debtor_nid}}، وهاتفه {{debtor_phone}}، ويُشار إليه بـ«<strong>الراهن</strong>».</p>\n\n<p class=\"party\"><strong>ثانيًا: السيد/ {{creditor_name}}</strong>، {{creditor_capacity}}، المقيم في {{creditor_address}}، الحامل للرقم القومي {{creditor_nid}}، وهاتفه {{creditor_phone}}، ويُشار إليه بـ«<strong>المرتهن</strong>».</p>\n\n<h2>التمهيد</h2>\n<p>وحيث إن الراهن مدين للمرتهن بمبلغ {{debt_amount}} بسبب {{debt_cause}}، وحيث إن الراهن يرغب في ترتيب حق عيني ضمانًا لهذا الدين، فقد اتفق الطرفان على ما يلي:</p>\n\n<h2>البند الأول: نوع الرهن ومحله</h2>\n<p>اتفق الطرفان على أن يكون الرهن من نوع: {{kind}}، ومحله: {{asset_desc}}، وقيمته: {{asset_value}}.</p>\n\n<h2>البند الثاني: الدين المضمون</h2>\n<p>يضمن هذا الرهن الوفاء بمبلغ <strong>{{debt_amount}}</strong> المستحق في {{debt_due}}، وملحقاته من فوائد قانونية ومصروفات مطالبة وما يستجد من مصروفات بعد إخطار الراهن.</p>\n\n<h2>البند الثالث: آثار الرهن</h2>\n<p>يكسب المرتهن بمقتضى هذا العقد حقًا عينيًا على المال المرهون، يكون له بمقتضاه أن يتقدم على الدائنين العاديين والدائنين التالين له في المرتبة في استيفاء حقه من ثمن ذلك المال، وذلك طبقًا للمادة 1030 من القانون المدني في الرهن الرسمي.</p>\n<p>وفي حالة الرهن الحيازي، يخول الرهن المرتهن الحق في حبس الشيء المرهون عن الناس كافة دون إخلال بحقوق الغير، ويسري عليه ما تسري عليه أحكام الرهن الحيازي في القانون المدني، ومنها ما نصت عليه المادة 1110.</p>\n\n<h2>البند الرابع: التزامات الراهن</h2>\n<ol>\n  <li>تسليم المال المرهون أو ترتيب الرهن عليه بما يجعله نافذًا في حق الغير، واستكمال إجراءات الشهر أو القيد كلما لزم الأمر.</li>\n  <li>المحافظة على المال المرهون وعدم التصرف فيه أو ترتيب أي حق آخر عليه من شأنه الإضرار بالمرتهن.</li>\n  <li>إخطار المرتهن بأي خطر يهدد المال المرهون أو بأي تعدٍ عليه.</li>\n</ol>\n\n<h2>البند الخامس: التزامات المرتهن</h2>\n<ol>\n  <li>رد المال المرهون إلى الراهن عند الوفاء بالدين المضمون أو انقضائه بأي سبب قانوني.</li>\n  <li>عدم استعمال المال المرهون أو التصرف فيه بما يجاوز ما يقتضيه حفظه وضمانه.</li>\n  <li>تقديم حساب عن المال المرهون إذا كان في حيازته وطُلب منه ذلك.</li>\n</ol>\n\n<h2>البند السادس: حلول الأجل والتنفيذ</h2>\n<p>إذا لم يفِ الراهن بالدين في ميعاده جاز للمرتهن التنفيذ على المال المرهون بالطريق المقرر قانونًا، وله أن يطلب من المحكمة المختصة بيع المال المرهون واستيفاء حقه من ثمنه. ولا يجوز الاتفاق على أن يتملك المرتهن المال المرهون مقابل الدين عند عدم الوفاء.</p>\n\n<h2>البند السابع: القانون الواجب التطبيق والاختصاص</h2>\n<p>تسري على هذا العقد أحكام القانون المصري، وتختص محاكم <strong>{{court_city}}</strong> بنظر أي نزاع ينشأ عن تنفيذه أو تفسيره.</p>\n\n<h2>البند الثامن: أحكام عامة</h2>\n<p>حُرر هذا العقد من {{copies}} بيد كل طرف نسخة، ولا يُعتد بأي تعديل عليه إلا إذا كان كتابةً وموقّعًا من الطرفين.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">الراهن</span>{{debtor_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المرتهن</span>{{creditor_name}}</div>\n</div>\n<div class=\"witness\">\n  <p><strong>الشهود:</strong></p>\n  <div class=\"sig-grid\">\n    <div class=\"sig\"><span class=\"role\">الشاهد الأول</span>{{witness1}}</div>\n    <div class=\"sig\"><span class=\"role\">الشاهد الثاني</span>{{witness2}}</div>\n  </div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 1030 من القانون المدني: تعريف الرهن الرسمي وكسب الدائن حقًا عينيًا على العقار.</li>\n    <li>المادة 1110 من القانون المدني: حق المرتهن في حبس الشيء المرهون في الرهن الحيازي.</li>\n    <li>المادتان 147 و148 من القانون المدني: العقد شريعة المتعاقدين وحسن النية.</li>\n    <li>قانون الشهر العقاري: إجراءات شهر الرهن العقاري وقيده.</li>\n  </ul>\n</div>"}];</script>
+<script src="site.js"></script>
+</body>
+</html>

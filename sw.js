@@ -1,5 +1,5 @@
-/* مكتب ريادة — service worker */
-const CACHE = 'riyada-v2';
+/* مكتب ريادة — service worker (شبكة أولًا، وكاش للعمل بدون إنترنت) */
+const CACHE = 'riyada-v3';
 const SHELL = [
   './', './index.html', './app.html', './templates.html', './services.html', './contact.html',
   './about.html', './clients.html', './style.css', './site.js', './app.js', './sync.js',
@@ -22,14 +22,14 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
-  if (url.pathname.includes('/storage/v1/') || url.pathname.includes('/rest/v1/')) return;
+  if (url.pathname.includes('/storage/v1/') || url.pathname.includes('/rest/v1/') || url.pathname.includes('/auth/v1/')) return;
   e.respondWith(
-    caches.match(req).then((hit) => {
-      const net = fetch(req).then((res) => {
-        if (res && res.ok) caches.open(CACHE).then((c) => c.put(req, res.clone()));
-        return res;
-      }).catch(() => hit);
-      return hit || net;
-    })
+    fetch(req).then((res) => {
+      if (res && res.ok) {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+      }
+      return res;
+    }).catch(() => caches.match(req).then((hit) => hit || caches.match('./index.html')))
   );
 });

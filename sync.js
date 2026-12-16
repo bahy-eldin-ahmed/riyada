@@ -90,7 +90,7 @@
 
   function safeName(name) {
     var n = String(name || 'file').slice(0, 120);
-    try { return encodeURIComponent(n); } catch (e) { return 'file'; }
+    try { return encodeURIComponent(n).replace(/%/g, '~'); } catch (e) { return 'file'; }
   }
   function remotePath(rec) {
     return S.uid + '/' + rec.id + '__' + safeName(rec.name);
@@ -162,7 +162,7 @@
           var parts = row.name.split('__');
           var id = parts[0];
           var name = parts.slice(1).join('__') || row.name;
-          try { name = decodeURIComponent(name); } catch (e) { }
+          try { name = decodeURIComponent(name.replace(/~/g, '%')); } catch (e) { }
           if (!id || have[id]) return;
           chain = chain.then(function () {
             return downloadOne(row).then(function (blob) {

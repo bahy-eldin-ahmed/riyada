@@ -155,6 +155,7 @@
       chain = chain.then(function () {
         return uploadOne(f).then(function () {
           ok++;
+          f.synced = true;
           return window.RiyadaStore.markSynced(f.id);
         }).catch(function () { fail++; });
       });

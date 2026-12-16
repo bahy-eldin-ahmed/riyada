@@ -356,7 +356,9 @@ details.faq p{margin:10px 0 0;color:#3d4a44;font-size:15px}
 .tool-card select{width:100%;margin:8px 0;padding:9px;border:1px solid var(--line);border-radius:9px;font-family:inherit}
 .mini{font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
 .mini input{width:70px;padding:7px;border:1px solid var(--line);border-radius:8px;font-family:inherit}
+[hidden]{display:none!important}
 .viewer{position:fixed;inset:0;z-index:80;background:#1d2521;display:flex;flex-direction:column}
+.viewer[hidden]{display:none!important}
 .v-bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--green);color:#fff;flex-wrap:wrap}
 .v-title{font-weight:600;font-size:15px;flex:1;min-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .v-tools{display:flex;align-items:center;gap:6px;color:#fff}

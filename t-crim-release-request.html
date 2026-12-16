@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>طلب إخلاء سبيل — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">طلب إخلاء سبيل</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">طلب إخلاء سبيل</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"crim-release-request","title":"طلب إخلاء سبيل","cat":"criminal","desc":"طلب الإفراج عن متهم محبوس احتياطيًا بضمان أو بغير ضمان.","keywords":"إخلاء سبيل حبس احتياطي إفراج ضمان نيابة محبوس","fields":[{"k":"authority","label":"الجهة المقدم إليها الطلب","group":"بيانات الطلب","ph":"النيابة العامة / قاضي التحقيق / المحكمة"},{"k":"case_no","label":"رقم القضية","group":"بيانات الطلب"},{"k":"case_year","label":"السنة القضائية","group":"بيانات الطلب"},{"k":"charge","label":"التهمة المنسوبة","group":"بيانات الطلب"},{"k":"detained_name","label":"اسم المحبوس","group":"الأطراف"},{"k":"detained_address","label":"عنوان المحبوس","group":"الأطراف"},{"k":"detention_date","label":"تاريخ الحبس","group":"بيانات الطلب"},{"k":"detention_place","label":"مكان الحبس","group":"بيانات الطلب"},{"k":"grounds","label":"أسباب الطلب","group":"موضوع الطلب","type":"textarea","wide":true},{"k":"guarantee","label":"الضمان المعروض","group":"موضوع الطلب","type":"textarea","wide":true,"ph":"محل إقامة ثابت / كفيل / ضمان مالي"},{"k":"lawyer_name","label":"اسم المحامي","group":"الطلبات"},{"k":"date_text","label":"تاريخ الطلب","group":"الطلبات"}],"body":"\n<p class=\"center\"><strong>طلب إخلاء سبيل</strong></p>\n\n<p>إلى السيد الأستاذ/ <strong>{{authority}}</strong> — القضية رقم {{case_no}} لسنة {{case_year}} — التهمة: {{charge}}.</p>\n\n<h2>أولًا: بيانات المحبوس</h2>\n<p><strong>المحبوس:</strong> السيد/ {{detained_name}}، المقيم في {{detained_address}}، والمحبوس احتياطيًا منذ {{detention_date}} في {{detention_place}}.</p>\n\n<h2>ثانيًا: موضوع الطلب</h2>\n<p>يلتمس المحبوس إخلاء سبيله بضمان أو بغير ضمان، أو استبدال الحبس الاحتياطي بأي تدبير أقل ضررًا، وذلك للأسباب الآتية:</p>\n<p>{{grounds}}</p>\n\n<h2>ثالثًا: الضمان المعروض</h2>\n<p>{{guarantee}}</p>\n\n<h2>رابعًا: الأساس القانوني</h2>\n<p>وحيث إن الحبس الاحتياطي تدبير استثنائي لا يجوز أن يُستعمل إلا عند توافر دواعيه المقررة قانونًا، وحيث إن المادة 142 من قانون الإجراءات الجنائية تنص على أن الحبس الاحتياطي ينتهي حتمًا بمضي المدة المقررة فيها، وأنه يجب الإفراج حتمًا عن المتهم المقبوض عليه في مواد الجنح بعد المدة المقررة من تاريخ استجوابه إذا كان له محل إقامة معروف في مصر وتوافرت الشروط الأخرى.</p>\n<p>وحيث إن المادة 143 من القانون نفسه تنص على أن للجهة المختصة أن تصدر أمرها بمد الحبس الاحتياطي أو بالإفراج عن المتهم بكفالة أو بغير كفالة.</p>\n<p>وحيث إن المادة 145 من القانون نفسه تنص على أنه في غير الأحوال التي يكون فيها الإفراج واجبًا حتمًا، لا يفرج عن المتهم بضمان أو بغير ضمان إلا بعد أن يعين له محلًا في الجهة الكائن بها مركز المحكمة إن لم يكن مقيمًا فيها، فإن المحبوس يعلن استعداده لتحديد محل إقامة معروف.</p>\n\n<h2>خامسًا: الطلبات</h2>\n<ol>\n  <li>إخلاء سبيل المحبوس بضمان أو بغير ضمان.</li>\n  <li>عرض الأمر على الجهة المختصة إذا كان الطلب مقدَّمًا إلى غيرها.</li>\n  <li>إثبات ما يعرضه المحبوس من ضمانات ومحل إقامة.</li>\n</ol>\n\n<p>مقدمه المحامي/ <strong>{{lawyer_name}}</strong> — بتاريخ {{date_text}}.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">المحبوس</span>{{detained_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المحامي</span>{{lawyer_name}}</div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 142 من قانون الإجراءات الجنائية: مدد الحبس الاحتياطي والإفراج الحتمي في الجنح.</li>\n    <li>المادة 143 من قانون الإجراءات الجنائية: مد الحبس أو الإفراج بكفالة أو بغير كفالة.</li>\n    <li>المادة 145 من قانون الإجراءات الجنائية: تحديد محل الإقامة عند الإفراج.</li>\n    <li>ملاحظة: القانون الساري هو القانون رقم 150 لسنة 1950، ويُعمل بالقانون رقم 174 لسنة 2025 من 1 أكتوبر 2027، وهو يعيد تنظيم الحبس الاحتياطي، فتُراجع المدد والأرقام عند التطبيق.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

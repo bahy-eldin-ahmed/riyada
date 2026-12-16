@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>عقد عمل — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عقد عمل</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">عقد عمل</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"employment","title":"عقد عمل","cat":"labor","desc":"عقد عمل فردي مكتوب من أربع نسخ وفق قانون العمل 14 لسنة 2025.","keywords":"عقد عمل عامل صاحب عمل أجر وظيفة فترة اختبار إجازة","parties":[{"key":"employer","label":"صاحب العمل (الطرف الأول)","map":{"name":"employer_name","capacity":"employer_capacity","nid":"employer_nid","address":"employer_address","phone":"employer_phone"}},{"key":"employee","label":"العامل (الطرف الثاني)","map":{"name":"employee_name","capacity":"employee_capacity","nid":"employee_nid","address":"employee_address","phone":"employee_phone"}}],"fields":[{"k":"city","label":"مكان تحرير العقد","group":"ديباجة العقد"},{"k":"day_name","label":"يوم التحرير","group":"ديباجة العقد"},{"k":"date_text","label":"تاريخ التحرير","group":"ديباجة العقد"},{"k":"employer_name","label":"اسم صاحب العمل","group":"الطرف الأول"},{"k":"employer_capacity","label":"صفة صاحب العمل","group":"الطرف الأول","ph":"مالك منشأة / مدير مفوض"},{"k":"employer_nid","label":"الرقم القومي / السجل التجاري","group":"الطرف الأول"},{"k":"employer_address","label":"عنوان صاحب العمل","group":"الطرف الأول"},{"k":"employer_phone","label":"تليفون صاحب العمل","group":"الطرف الأول"},{"k":"employee_name","label":"اسم العامل","group":"الطرف الثاني"},{"k":"employee_capacity","label":"صفة العامل","group":"الطرف الثاني"},{"k":"employee_nid","label":"الرقم القومي للعامل","group":"الطرف الثاني"},{"k":"employee_address","label":"عنوان العامل","group":"الطرف الثاني"},{"k":"employee_phone","label":"تليفون العامل","group":"الطرف الثاني"},{"k":"job_title","label":"المسمى الوظيفي","group":"العمل والأجر","ph":"محاسب / مهندس / إداري"},{"k":"job_desc","label":"وصف المهام","group":"العمل والأجر","type":"textarea","wide":true},{"k":"workplace","label":"مكان العمل","group":"العمل والأجر"},{"k":"contract_type","label":"نوع العقد","group":"العمل والأجر","type":"select","options":["غير محدد المدة","محدد المدة","للعمل في مشروع معين"]},{"k":"start_date","label":"تاريخ بدء العمل","group":"العمل والأجر"},{"k":"probation","label":"فترة الاختبار","group":"العمل والأجر","ph":"ثلاثة أشهر"},{"k":"wage","label":"الأجر الشهري","group":"العمل والأجر"},{"k":"wage_words","label":"الأجر (كتابة)","group":"العمل والأجر"},{"k":"wage_day","label":"موعد صرف الأجر","group":"العمل والأجر","ph":"نهاية كل شهر"},{"k":"allowances","label":"المزايا والبدلات","group":"المزايا والإجازات","type":"textarea","wide":true,"ph":"بدل انتقال، تأمين صحي، عمولة…"},{"k":"leave_days","label":"الإجازة السنوية (يوم)","group":"المزايا والإجازات","ph":"21"},{"k":"work_hours","label":"ساعات العمل","group":"المزايا والإجازات","ph":"8 ساعات يوميًا / 48 أسبوعيًا"},{"k":"notice","label":"مهلة الإخطار قبل الإنهاء","group":"الإنهاء","ph":"ثلاثة أشهر"},{"k":"court_city","label":"مدينة المحكمة العمالية المختصة","group":"الاختصاص"},{"k":"witness1","label":"الشاهد الأول","group":"التوقيعات"},{"k":"witness2","label":"الشاهد الثاني","group":"التوقيعات"}],"body":"\n<p>إنه في يوم <strong>{{day_name}}</strong> الموافق <strong>{{date_text}}</strong>، تحرر هذا العقد بمدينة <strong>{{city}}</strong> بين كل من:</p>\n\n<p class=\"party\"><strong>أولًا: السيد/ {{employer_name}}</strong>، {{employer_capacity}}، المقيم في {{employer_address}}، الحامل للرقم القومي/السجل {{employer_nid}}، وهاتفه {{employer_phone}}، ويُشار إليه بـ«<strong>صاحب العمل</strong>».</p>\n\n<p class=\"party\"><strong>ثانيًا: السيد/ {{employee_name}}</strong>، {{employee_capacity}}، المقيم في {{employee_address}}، الحامل للرقم القومي {{employee_nid}}، وهاتفه {{employee_phone}}، ويُشار إليه بـ«<strong>العامل</strong>».</p>\n\n<h2>التمهيد</h2>\n<p>وحيث إن صاحب العمل يرغب في استخدام العامل، وحيث إن العامل قبل العمل لدى صاحب العمل تحت إدارته أو إشرافه لقاء أجر، فقد اتفق الطرفان على ما يلي، ويُعد هذا العقد عقد عمل فرديًا يحكمه قانون العمل الصادر بالقانون رقم 14 لسنة 2025، مع مراعاة أحكام القانون المدني فيما لم يرد بشأنه نص خاص:</p>\n\n<h2>البند الأول: طبيعة العمل</h2>\n<p>يعمل العامل لدى صاحب العمل في وظيفة: <strong>{{job_title}}</strong>، بمهام: {{job_desc}}، ومكان العمل: {{workplace}}. ولا يجوز تكليف العامل بعمل غير المتفق عليه إلا في الحدود التي يجيزها قانون العمل.</p>\n\n<h2>البند الثاني: نوع العقد ومدته</h2>\n<p>هذا العقد من نوع: <strong>{{contract_type}}</strong>، ويبدأ العمل في <strong>{{start_date}}</strong>.</p>\n<p>وإذا كان العقد غير محدد المدة، أو لم تُذكر مدته، أو استمر تنفيذ عقد محدد المدة بعد انتهائه دون اتفاق مكتوب، اعتُبر العقد غير محدد المدة منذ إبرامه، طبقًا للمادة 88 من قانون العمل 14 لسنة 2025.</p>\n\n<h2>البند الثالث: فترة الاختبار</h2>\n<p>يخضع العامل لفترة اختبار مدتها <strong>{{probation}}</strong> من تاريخ بدء العمل، وتُحدد فترة الاختبار بمدة لا تزيد على ثلاثة أشهر، ولا يجوز تعيين العامل تحت الاختبار أكثر من مرة لدى صاحب عمل واحد، طبقًا للمادة 90 من قانون العمل 14 لسنة 2025.</p>\n\n<h2>البند الرابع: الأجر</h2>\n<p>يستحق العامل أجرًا شهريًا قدره <strong>{{wage}} جنيهًا مصريًا</strong> (فقط {{wage_words}} جنيهًا مصريًا لا غير)، يُصرف في {{wage_day}}. وتُحدد المزايا والبدلات على النحو الآتي: {{allowances}}.</p>\n<p>ويلتزم صاحب العمل بأداء الأجر في موعده، وبمنح العامل علاوته الدورية والمستحقات القانونية المقررة، ولا يجوز الخصم من الأجر إلا في الحدود التي يقررها القانون.</p>\n\n<h2>البند الخامس: ساعات العمل والإجازات</h2>\n<p>ساعات العمل: {{work_hours}}. ويستحق العامل إجازة سنوية بأجر قدرها <strong>{{leave_days}}</strong> يومًا، ولا يدخل في حسابها أيام الأعياد الرسمية والراحة الأسبوعية، وذلك وفقًا للمادة 124 من قانون العمل 14 لسنة 2025. ويُحدد صاحب العمل مواعيد الإجازة وفق مقتضيات العمل، ولا يجوز للعامل النزول عن إجازته.</p>\n\n<h2>البند السادس: التزامات العامل</h2>\n<ol>\n  <li>أداء العمل بنفسه وبالعناية اللازمة، والالتزام بمواعيد العمل واللوائح المنظمة له.</li>\n  <li>المحافظة على أسرار العمل ومعلومات صاحب العمل وعدم إفشائها للغير.</li>\n  <li>المحافظة على أدوات العمل وأموال صاحب العمل، ورد ما في عهدته عند انتهاء العقد.</li>\n  <li>عدم العمل لدى منافس أو مزاولة نشاط منافس أثناء سريان العقد دون موافقة كتابية.</li>\n</ol>\n\n<h2>البند السابع: التزامات صاحب العمل</h2>\n<ol>\n  <li>تحرير هذا العقد كتابةً باللغة العربية من أربع نسخ: نسخة لصاحب العمل، ونسخة للعامل، ونسخة تُودع بمكتب التأمين الاجتماعي المختص، ونسخة للجهة الإدارية المختصة، طبقًا للمادة 89 من قانون العمل 14 لسنة 2025.</li>\n  <li>إنشاء ملف للعامل يتضمن بياناته وتاريخ بدء خدمته وأجره والجزاءات والإجازات وصورة من عقد العمل، طبقًا للمادة 92 من قانون العمل 14 لسنة 2025.</li>\n  <li>توفير ظروف العمل الآمنة، وسداد الأجر في موعده، والاشتراك عن العامل في التأمينات الاجتماعية.</li>\n  <li>منح العامل شهادة خبرة عند انتهاء العقد تتضمن تاريخ التحاقه ونوع العمل ومدة الخدمة.</li>\n</ol>\n\n<h2>البند الثامن: إنهاء العقد</h2>\n<p>لا يجوز لأي من الطرفين إنهاء العقد غير محدد المدة إلا بمبرر مشروع وكافٍ، ويراعى أن يتم الإنهاء في وقت مناسب لظروف العمل، طبقًا للمادة 157 من قانون العمل 14 لسنة 2025. ويلتزم الطرف الراغب في الإنهاء بإخطار الطرف الآخر كتابةً قبل الإنهاء بمدة <strong>{{notice}}</strong>.</p>\n<p>وينتهي العقد محدد المدة بانقضاء مدته، ويستحق العامل مكافأة تعادل أجر شهر عن كل سنة من سنوات الخدمة إذا كان الإنهاء من جانب صاحب العمل، وذلك مع مراعاة أحكام المادة 154 من قانون العمل 14 لسنة 2025 والقواعد الانتقالية المقررة في القانون.</p>\n\n<h2>البند التاسع: تسوية المستحقات</h2>\n<p>عند انتهاء العقد يلتزم صاحب العمل بتسوية مستحقات العامل من أجر ورصيد إجازات ومكافأة نهاية الخدمة إن كانت مستحقة، ويلتزم العامل برد ما في عهدته من أموال ومستندات.</p>\n\n<h2>البند العاشر: القانون الواجب التطبيق والاختصاص</h2>\n<p>تسري على هذا العقد أحكام قانون العمل المصري والقانون المدني، وتختص المحكمة العمالية المختصة بـ <strong>{{court_city}}</strong> بنظر أي نزاع ينشأ عن تنفيذ هذا العقد.</p>\n\n<h2>البند الحادي عشر: أحكام عامة</h2>\n<p>حُرر هذا العقد من أربع نسخ بيد كل طرف نسخة، ولا يُعتد بأي تعديل عليه إلا إذا كان كتابةً وموقّعًا من الطرفين.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">صاحب العمل</span>{{employer_name}}</div>\n  <div class=\"sig\"><span class=\"role\">العامل</span>{{employee_name}}</div>\n</div>\n<div class=\"witness\">\n  <p><strong>الشهود:</strong></p>\n  <div class=\"sig-grid\">\n    <div class=\"sig\"><span class=\"role\">الشاهد الأول</span>{{witness1}}</div>\n    <div class=\"sig\"><span class=\"role\">الشاهد الثاني</span>{{witness2}}</div>\n  </div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>قانون العمل الصادر بالقانون رقم 14 لسنة 2025، الساري اعتبارًا من 1 سبتمبر 2025، وقد ألغى القانون رقم 12 لسنة 2003.</li>\n    <li>المادة 87: إبرام عقد العمل لمدة غير محددة أو لمدة محددة إذا اقتضت طبيعة العمل.</li>\n    <li>المادة 88: اعتبار العقد غير محدد المدة إذا كان غير مكتوب أو لم تُذكر مدته.</li>\n    <li>المادة 89: تحرير العقد كتابةً بالعربية من أربع نسخ وبياناته الإلزامية.</li>\n    <li>المادة 90: فترة الاختبار لا تزيد على ثلاثة أشهر.</li>\n    <li>المادة 92: ملف العامل وبياناته.</li>\n    <li>المادة 124: الإجازة السنوية بأجر.</li>\n    <li>المادتان 154 و157: انتهاء العقد محدد المدة ومكافأة نهاية الخدمة، والإنهاء بمبرر مشروع للعقد غير محدد المدة.</li>\n    <li>المادة 674 من القانون المدني: تعريف عقد العمل.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

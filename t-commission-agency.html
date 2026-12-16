@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>عقد وكالة بالعمولة — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عقد وكالة بالعمولة</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">عقد وكالة بالعمولة</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"commission-agency","title":"عقد وكالة بالعمولة","cat":"commercial","desc":"وكيل يتعاقد باسمه لحساب موكله مقابل عمولة على الصفقات.","keywords":"وكالة بالعمولة وكيل موكل عمولة بيع شراء تجارة","parties":[{"key":"principal","label":"الموكل (الطرف الأول)","map":{"name":"principal_name","capacity":"principal_capacity","nid":"principal_nid","address":"principal_address","phone":"principal_phone"}},{"key":"agent","label":"الوكيل بالعمولة (الطرف الثاني)","map":{"name":"agent_name","capacity":"agent_capacity","nid":"agent_nid","address":"agent_address","phone":"agent_phone"}}],"fields":[{"k":"city","label":"مكان تحرير العقد","group":"ديباجة العقد"},{"k":"day_name","label":"يوم التحرير","group":"ديباجة العقد"},{"k":"date_text","label":"تاريخ التحرير","group":"ديباجة العقد"},{"k":"principal_name","label":"اسم الموكل","group":"الطرف الأول"},{"k":"principal_capacity","label":"صفة الموكل","group":"الطرف الأول"},{"k":"principal_nid","label":"الرقم القومي / السجل التجاري","group":"الطرف الأول"},{"k":"principal_address","label":"عنوان الموكل","group":"الطرف الأول"},{"k":"principal_phone","label":"تليفون الموكل","group":"الطرف الأول"},{"k":"agent_name","label":"اسم الوكيل","group":"الطرف الثاني"},{"k":"agent_capacity","label":"صفة الوكيل","group":"الطرف الثاني"},{"k":"agent_nid","label":"الرقم القومي / السجل التجاري للوكيل","group":"الطرف الثاني"},{"k":"agent_address","label":"عنوان الوكيل","group":"الطرف الثاني"},{"k":"agent_phone","label":"تليفون الوكيل","group":"الطرف الثاني"},{"k":"scope","label":"حدود الوكالة","group":"الوكالة والعمولة","type":"textarea","wide":true,"ph":"بيع/شراء بضائع، إبرام صفقات، تحصيل…"},{"k":"region","label":"منطقة نشاط الوكيل","group":"الوكالة والعمولة"},{"k":"duration","label":"مدة العقد","group":"الوكالة والعمولة"},{"k":"commission","label":"العمولة","group":"الوكالة والعمولة","ph":"2% من قيمة كل صفقة"},{"k":"commission_due","label":"ميعاد استحقاق العمولة","group":"الوكالة والعمولة"},{"k":"limit","label":"حد الصرف أو الشراء دون إذن","group":"الوكالة والعمولة"},{"k":"court_city","label":"مدينة المحكمة المختصة","group":"الاختصاص"},{"k":"witness1","label":"الشاهد الأول","group":"التوقيعات"},{"k":"witness2","label":"الشاهد الثاني","group":"التوقيعات"}],"body":"\n<p>إنه في يوم <strong>{{day_name}}</strong> الموافق <strong>{{date_text}}</strong>، تحرر هذا العقد بمدينة <strong>{{city}}</strong> بين كل من:</p>\n\n<p class=\"party\"><strong>أولًا: السيد/ {{principal_name}}</strong>، {{principal_capacity}}، المقيم في {{principal_address}}، الحامل للرقم القومي/السجل {{principal_nid}}، وهاتفه {{principal_phone}}، ويُشار إليه بـ«<strong>الموكل</strong>».</p>\n\n<p class=\"party\"><strong>ثانيًا: السيد/ {{agent_name}}</strong>، {{agent_capacity}}، المقيم في {{agent_address}}، الحامل للرقم القومي/السجل {{agent_nid}}، وهاتفه {{agent_phone}}، ويُشار إليه بـ«<strong>الوكيل</strong>».</p>\n\n<h2>التمهيد</h2>\n<p>وحيث إن الموكل يرغب في أن يتولى الوكيل القيام بالأعمال الموصوفة أدناه لحسابه، وحيث إن الوكيل قبل ذلك مقابل عمولة، فقد اتفق الطرفان على ما يلي، ويُعد هذا العقد وكالة بأجر تحكمها أحكام الوكالة في القانون المدني، مع مراعاة ما يقره القانون التجاري بشأن الوكالة بالعمولة:</p>\n\n<h2>البند الأول: حدود الوكالة</h2>\n<p>يتولى الوكيل القيام بالأعمال الآتية: {{scope}}، وذلك في منطقة نشاط: {{region}}. ولا يجوز للوكيل أن يجاوز حدود هذه الوكالة، وكل تصرف يخرج عنها يقع على مسؤوليته الشخصية.</p>\n\n<h2>البند الثاني: صفة الوكيل</h2>\n<p>يتعاقد الوكيل باسمه شخصيًا لحساب الموكل، ويُعد في مواجهة الغير متعاقدًا أصيلًا، ويرجع على الموكل بما أنفقه في حدود الوكالة. ويلتزم الوكيل بأن يوضح للموكل في حساباته كل ما تعاقد عليه لحسابه.</p>\n\n<h2>البند الثالث: العمولة</h2>\n<p>يستحق الوكيل عمولة قدرها: <strong>{{commission}}</strong>، تُستحق {{commission_due}}. ولا يستحق الوكيل عمولة عن الصفقات التي لم تتم بسبب راجع إليه، ولا عن الأعمال الخارجة عن نطاق الوكالة.</p>\n\n<h2>البند الرابع: حدود الصرف</h2>\n<p>لا يجوز للوكيل أن يتعاقد أو يصرف أو يلتزم بأكثر من: {{limit}} دون إذن كتابي مسبق من الموكل.</p>\n\n<h2>البند الخامس: المدة</h2>\n<p>مدة هذا العقد: {{duration}}، ويبدأ من تاريخ التوقيع. ويجوز تجديده باتفاق كتابي بين الطرفين قبل انتهاء مدته.</p>\n\n<h2>البند السادس: التزامات الوكيل</h2>\n<ol>\n  <li>تنفيذ الوكالة بالعناية اللازمة وبما يحقق مصلحة الموكل، وبذل عناية الشخص المعتاد في أعماله.</li>\n  <li>موافاة الموكل بالمعلومات الضرورية عما وصل إليه في تنفيذ الوكالة، وتقديم حساب عنها، طبقًا للمادة 705 من القانون المدني.</li>\n  <li>تسليم الموكل كل ما حصل عليه من أموال ومستندات بسبب الوكالة.</li>\n  <li>عدم التعاقد مع نفسه أو مع من له مصلحة معه في ذات الموضوع دون إذن كتابي، وعدم استغلال الوكالة لمصلحته الشخصية.</li>\n</ol>\n\n<h2>البند السابع: التزامات الموكل</h2>\n<ol>\n  <li>سداد العمولة والمصروفات المتفق عليها في مواعيدها.</li>\n  <li>تمكين الوكيل من المعلومات والمستندات اللازمة لتنفيذ الوكالة.</li>\n  <li>إخطار الوكيل كتابةً بأي تغيير في حدود الوكالة أو في بياناته.</li>\n</ol>\n\n<h2>البند الثامن: انتهاء الوكالة</h2>\n<p>تنتهي الوكالة بإتمام العمل المتفق عليه، أو بانقضاء مدتها، أو باتفاق الطرفين، أو بعزل الوكيل أو تنازله. ويجوز للوكيل أن ينزل عن الوكالة في أي وقت، ويتم التنازل بإعلانه للموكل، وإذا كانت الوكالة بأجر كان الوكيل ملزمًا بتعويض الموكل عن الضرر الذي لحقه من جراء التنازل في وقت غير مناسب، طبقًا للمادة 716 من القانون المدني.</p>\n\n<h2>البند التاسع: الفسخ والتعويض</h2>\n<p>إذا أخل أحد الطرفين بالتزاماته جاز للطرف الآخر بعد أعذاره كتابةً طلب التنفيذ أو الفسخ مع التعويض طبقًا للمادة 157 من القانون المدني.</p>\n\n<h2>البند العاشر: القانون الواجب التطبيق والاختصاص</h2>\n<p>تسري على هذا العقد أحكام القانون المصري، وتختص محاكم <strong>{{court_city}}</strong> بنظر أي نزاع ينشأ عن تنفيذه أو تفسيره.</p>\n\n<h2>البند الحادي عشر: أحكام عامة</h2>\n<p>حُرر هذا العقد من {{copies}} بيد كل طرف نسخة للعمل بمقتضاها، ولا يُعتد بأي تعديل عليه إلا إذا كان كتابةً وموقّعًا من الطرفين.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">الموكل</span>{{principal_name}}</div>\n  <div class=\"sig\"><span class=\"role\">الوكيل بالعمولة</span>{{agent_name}}</div>\n</div>\n<div class=\"witness\">\n  <p><strong>الشهود:</strong></p>\n  <div class=\"sig-grid\">\n    <div class=\"sig\"><span class=\"role\">الشاهد الأول</span>{{witness1}}</div>\n    <div class=\"sig\"><span class=\"role\">الشاهد الثاني</span>{{witness2}}</div>\n  </div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 699 من القانون المدني: الوكالة عقد يلتزم به الوكيل بالقيام بعمل قانوني لحساب الموكل.</li>\n    <li>المادة 705 من القانون المدني: التزام الوكيل بموافاة الموكل بالمعلومات وتقديم الحساب.</li>\n    <li>المادة 709 من القانون المدني: الوكالة تبرعية ما لم يُتفق على أجر صراحةً.</li>\n    <li>المادة 716 من القانون المدني: تنازل الوكيل عن الوكالة وتعويض الموكل عند التنازل في وقت غير مناسب.</li>\n    <li>القانون التجاري رقم 17 لسنة 1999: ينظم الوكالة بالعمولة كعمل تجاري، وتُراجع مواده عند التعاقد مع الغير.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

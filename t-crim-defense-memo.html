@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>مذكرة دفاع في جنحة — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">مذكرة دفاع في جنحة</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">مذكرة دفاع في جنحة</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"crim-defense-memo","title":"مذكرة دفاع في جنحة","cat":"criminal","desc":"مذكرة دفاع منظمة بالدفوع الشكلية والموضوعية والطلبات.","keywords":"مذكرة دفاع جنحة دفوع براءة محامي مرافعة","fields":[{"k":"court_name","label":"المحكمة","group":"بيانات القضية"},{"k":"case_no","label":"رقم الدعوى","group":"بيانات القضية"},{"k":"case_year","label":"السنة القضائية","group":"بيانات القضية"},{"k":"session_date","label":"تاريخ الجلسة","group":"بيانات القضية"},{"k":"defendant_name","label":"اسم المتهم","group":"الأطراف"},{"k":"charge","label":"التهمة المنسوبة","group":"الأطراف"},{"k":"facts","label":"وقائع الدعوى","group":"المذكرة","type":"textarea","wide":true},{"k":"formal_defenses","label":"الدفوع الشكلية","group":"المذكرة","type":"textarea","wide":true,"ph":"بطلان الإجراءات، سقوط الحق في الشكوى، عدم قبول الدعوى"},{"k":"substantive_defenses","label":"الدفوع الموضوعية","group":"المذكرة","type":"textarea","wide":true},{"k":"requests","label":"الطلبات","group":"الطلبات","type":"textarea","wide":true},{"k":"lawyer_name","label":"اسم المحامي","group":"الطلبات"},{"k":"date_text","label":"تاريخ المذكرة","group":"الطلبات"}],"body":"\n<p class=\"center\"><strong>مذكرة دفاع</strong></p>\n\n<p>مقدمة إلى السيد الأستاذ/ رئيس <strong>{{court_name}}</strong> في الدعوى رقم {{case_no}} لسنة {{case_year}}، المحدد لها جلسة {{session_date}}.</p>\n\n<p><strong>المتهم:</strong> السيد/ {{defendant_name}} — <strong>التهمة:</strong> {{charge}}.</p>\n\n<h2>أولًا: وقائع الدعوى</h2>\n<p>{{facts}}</p>\n\n<h2>ثانيًا: الدفوع الشكلية</h2>\n<p>{{formal_defenses}}</p>\n\n<h2>ثالثًا: الدفوع الموضوعية</h2>\n<p>{{substantive_defenses}}</p>\n<p>وحيث إن الأصل في الإنسان البراءة، وإن الحكم بالإدانة لا يقوم إلا على يقين لا يتطرق إليه الشك، وإن الشك يفسر لصالح المتهم، فإن الواقعة المنسوبة إلى المتهم لم تثبت في حقه بأدلة قاطعة.</p>\n\n<h2>رابعًا: الطلبات</h2>\n<p>{{requests}}</p>\n<p>ولأجل ذلك يُطلب: الحكم ببراءة المتهم مما نُسب إليه، واحتياطيًا عدم قبول الدعوى أو بطلان الإجراءات أو إسقاط العقوبة بحسب الأحوال، مع إلزام المدعي بالحقوق المدنية بالمصاريف وأتعاب المحاماة.</p>\n\n<p>مقدمه المحامي/ <strong>{{lawyer_name}}</strong> — بتاريخ {{date_text}}.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">المتهم</span>{{defendant_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المحامي</span>{{lawyer_name}}</div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 232 من قانون الإجراءات الجنائية: تنظيم إحالة الدعوى إلى محكمة الجنح، وتُستكمل منها بيانات الدعوى.</li>\n    <li>مبادئ عامة: قرينة البراءة، وأن الشك يفسر لصالح المتهم، وبطلان الإجراءات الجوهرية.</li>\n    <li>ملاحظة: تُراجع نصوص قانون الإجراءات الجنائية السارية عند إعداد المذكرة، إذ يبدأ العمل بالقانون رقم 174 لسنة 2025 في 1 أكتوبر 2027.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

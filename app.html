@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#0B3D2E">
+<title>التطبيق — مكتب ريادة</title>
+<meta name="description" content="تطبيق مكتب ريادة: مكتبة ملفات مشتركة بين الكمبيوتر والموبايل، فتح وطباعة وتحويل الملفات.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script src="gate.js"></script>
+</head>
+<body data-page="app">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html" aria-current="page">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+  </div>
+</header>
+<section class="hero hero-sm app-hero"><div class="inner">
+  <h1>تطبيق مكتب ريادة</h1>
+  <p class="tag">مكتبة ملفات واحدة على الكمبيوتر والموبايل: ارفع من الموبايل، افتح واطبع من الكمبيوتر.</p>
+  <div class="rule"></div>
+  <div class="row hero-actions">
+    <button class="btn gold" id="btnInstall" type="button" hidden>ثبّت التطبيق على الجهاز</button>
+    <a class="btn light" href="#install">طريقة التركيب</a>
+  </div>
+</div></section>
+<main class="page app-main">
+  <div class="app-tabs">
+    <button class="tab active" type="button" data-tab="files">الملفات</button>
+    <button class="tab" type="button" data-tab="tools">أدوات الملفات</button>
+    <button class="tab" type="button" data-tab="settings">الإعدادات</button>
+  </div>
+
+  <section class="app-panel" id="tab-files">
+    <div class="drop" id="drop">
+      <input type="file" id="fileInput" multiple hidden>
+      <p class="drop-title">اسحب الملفات هنا</p>
+      <p class="hint">أو</p>
+      <button class="btn gold" id="btnPick" type="button">اختر ملفات من الجهاز</button>
+      <p class="hint">PDF · صور · Word · Excel · نصوص</p>
+    </div>
+    <div class="lib-bar">
+      <input type="search" id="libSearch" placeholder="ابحث في الملفات…" aria-label="بحث في الملفات">
+      <button class="btn ghost small" id="btnRefresh" type="button">تحديث</button>
+      <span class="lib-count" id="storageInfo"></span>
+    </div>
+    <div class="lib-grid" id="libGrid"></div>
+    <div class="empty-state" id="libEmpty">مكتبة الملفات فاضية. ارفع أول ملف.</div>
+  </section>
+
+  <section class="app-panel" id="tab-tools" hidden>
+    <div class="tools-grid">
+
+      <div class="tool-card">
+        <h3>صور ← PDF</h3>
+        <p class="hint">اختر صورًا (JPG/PNG) بالترتيب، ويتكوّن ملف PDF بمقاس A4.</p>
+        <input type="file" id="toolImgPdfFiles" accept="image/*" multiple>
+        <button class="btn gold small" id="toolImgPdfGo" type="button">إنشاء PDF</button>
+      </div>
+
+      <div class="tool-card">
+        <h3>دمج ملفات PDF</h3>
+        <p class="hint">اختر ملفين أو أكثر، ويُدمجون في ملف واحد بالترتيب.</p>
+        <input type="file" id="toolMergeFiles" accept="application/pdf" multiple>
+        <button class="btn gold small" id="toolMergeGo" type="button">دمج</button>
+      </div>
+
+      <div class="tool-card">
+        <h3>تقسيم PDF</h3>
+        <p class="hint">استخرج نطاق صفحات من ملف PDF في ملف جديد.</p>
+        <input type="file" id="toolSplitFile" accept="application/pdf">
+        <div class="row tight">
+          <label class="mini">من <input type="number" id="splitFrom" min="1" value="1"></label>
+          <label class="mini">إلى <input type="number" id="splitTo" min="1" value="1"></label>
+        </div>
+        <button class="btn gold small" id="toolSplitGo" type="button">استخراج</button>
+      </div>
+
+      <div class="tool-card">
+        <h3>PDF ← صور</h3>
+        <p class="hint">حوّل كل صفحة إلى صورة PNG داخل ملف ZIP.</p>
+        <input type="file" id="toolPdfImgFile" accept="application/pdf">
+        <button class="btn gold small" id="toolPdfImgGo" type="button">تحويل</button>
+      </div>
+
+      <div class="tool-card">
+        <h3>Word / نص ← PDF</h3>
+        <p class="hint">افتح ملف Word أو نص، ويُجهّز للطباعة أو الحفظ كـ PDF من نافذة الطباعة.</p>
+        <input type="file" id="toolDocFile" accept=".docx,.doc,.txt,.md">
+        <button class="btn gold small" id="toolDocGo" type="button">تجهيز وطباعة</button>
+      </div>
+
+      <div class="tool-card">
+        <h3>تحويل صيغة الصور</h3>
+        <p class="hint">تحويل بين JPG وPNG (مفيد لصور الموبايل قبل إرسالها).</p>
+        <input type="file" id="toolImgConvertFiles" accept="image/*" multiple>
+        <select id="imgTarget">
+          <option value="image/jpeg">إلى JPG</option>
+          <option value="image/png">إلى PNG</option>
+        </select>
+        <button class="btn gold small" id="toolImgConvertGo" type="button">تحويل</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="app-panel" id="tab-settings" hidden>
+    <div class="settings-grid">
+      <div class="tool-card">
+        <h3>المزامنة بين الأجهزة</h3>
+        <div id="syncBox"></div>
+      </div>
+      <div class="tool-card">
+        <h3>نسخة احتياطية</h3>
+        <p class="hint">صدّر كل الملفات في ملف ZIP واحد، أو احذف نسخة هذا الجهاز.</p>
+        <div class="row"><button class="btn ghost small" id="btnExportLib" type="button">تصدير ZIP</button>
+        <button class="btn ghost small danger" id="btnClearLib" type="button">حذف ملفات الجهاز</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="install">
+    <div class="section-head"><h2>تركيب التطبيق على الكمبيوتر والموبايل</h2></div>
+    <div class="grid three">
+      <div class="why-card"><h3>على الأندرويد</h3><p>افتح الرابط في Chrome، ثم من القائمة ⋮ اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية». يظهر كأيقونة مستقلة.</p></div>
+      <div class="why-card"><h3>على الكمبيوتر</h3><p>افتح الرابط في Chrome أو Edge، ومن أيقونة التثبيت في شريط العنوان اختر «تثبيت». يفتح في نافذة مستقلة.</p></div>
+      <div class="why-card"><h3>على الآيفون</h3><p>افتح الرابط في Safari، اضغط زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية».</p></div>
+    </div>
+    <p class="hint">التطبيق يعمل بنفس الرابط على كل الأجهزة، ولا يحتاج متجرًا ولا اشتراكًا.</p>
+  </section>
+</main>
+
+<div class="viewer" id="viewer" hidden>
+  <div class="v-bar">
+    <span class="v-title" id="vTitle">ملف</span>
+    <div class="v-tools" id="vTools"></div>
+    <div class="v-actions">
+      <button class="btn small ghost" id="vPrint" type="button">طباعة</button>
+      <button class="btn small ghost" id="vDownload" type="button">تحميل</button>
+      <button class="btn small gold" id="vClose" type="button">إغلاق</button>
+    </div>
+  </div>
+  <div class="v-stage" id="vStage"></div>
+</div>
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
+</footer>
+<script src="assets/vendor/pdf.min.js"></script>
+<script src="assets/vendor/pdf-lib.min.js"></script>
+<script src="assets/vendor/mammoth.browser.min.js"></script>
+<script src="assets/vendor/jszip.min.js"></script>
+<script src="sync.js"></script>
+<script src="app.js"></script>
+<script src="office.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

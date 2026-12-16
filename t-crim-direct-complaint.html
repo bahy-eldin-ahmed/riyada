@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>عريضة جنحة مباشرة — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عريضة جنحة مباشرة</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">عريضة جنحة مباشرة</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"crim-direct-complaint","title":"عريضة جنحة مباشرة","cat":"criminal","desc":"تكليف المتهم بالحضور مباشرة أمام محكمة الجنح مع الادعاء المدني.","keywords":"جنحة مباشرة ادعاء مباشر تكليف بالحضور محكمة جنح شكوى","fields":[{"k":"court_name","label":"المحكمة","group":"بيانات الدعوى","ph":"محكمة جنح …"},{"k":"case_no","label":"رقم الدعوى","group":"بيانات الدعوى"},{"k":"case_year","label":"السنة القضائية","group":"بيانات الدعوى"},{"k":"prosecution","label":"النيابة العامة","group":"بيانات الدعوى"},{"k":"plaintiff_name","label":"المدعي بالحقوق المدنية","group":"الأطراف"},{"k":"plaintiff_address","label":"عنوان المدعي","group":"الأطراف"},{"k":"defendant_name","label":"اسم المتهم","group":"الأطراف"},{"k":"defendant_address","label":"عنوان المتهم","group":"الأطراف"},{"k":"charge","label":"وصف الجريمة","group":"موضوع الدعوى","ph":"جنحة إصرار على الامتناع / إتلاف / سب وقذف…"},{"k":"date_incident","label":"تاريخ الواقعة","group":"موضوع الدعوى"},{"k":"place_incident","label":"مكان الواقعة","group":"موضوع الدعوى"},{"k":"facts","label":"وقائع الدعوى","group":"موضوع الدعوى","type":"textarea","wide":true},{"k":"evidence","label":"الأدلة","group":"موضوع الدعوى","type":"textarea","wide":true,"ph":"المستندات، الشهود، التقرير الفني"},{"k":"civil_claim","label":"التعويض المدني المطلوب","group":"الطلبات"},{"k":"lawyer_name","label":"اسم المحامي","group":"الطلبات"},{"k":"date_text","label":"تاريخ العريضة","group":"الطلبات"}],"body":"\n<p class=\"center\"><strong>عريضة جنحة مباشرة</strong></p>\n\n<p>إلى السيد الأستاذ/ رئيس <strong>{{court_name}}</strong> — دائرة الجنح.</p>\n\n<p><strong>الدعوى رقم {{case_no}} لسنة {{case_year}}</strong> — النيابة العامة: {{prosecution}}.</p>\n\n<h2>أولًا: الأطراف</h2>\n<p><strong>المدعي بالحقوق المدنية:</strong> السيد/ {{plaintiff_name}}، المقيم في {{plaintiff_address}}.</p>\n<p><strong>المتهم:</strong> السيد/ {{defendant_name}}، المقيم في {{defendant_address}}.</p>\n\n<h2>ثانيًا: موضوع الدعوى</h2>\n<p>تتعلق الدعوى بجريمة: {{charge}}، التي وقعت في {{date_incident}} بمكان الواقعة: {{place_incident}}.</p>\n\n<h2>ثالثًا: الوقائع</h2>\n<p>{{facts}}</p>\n\n<h2>رابعًا: الأدلة</h2>\n<p>{{evidence}}</p>\n\n<h2>خامسًا: الأساس القانوني</h2>\n<p>وحيث إنه يجوز تحريك الدعوى الجنائية بطريق التكليف بالحضور المباشر من المتهم من جانب المدعي بالحقوق المدنية، إذ نصت المادة 232 من قانون الإجراءات الجنائية على أن الدعوى تُحال إلى محكمة الجنح بناءً على تكليف المتهم مباشرة بالحضور من قبل أحد أعضاء النيابة العامة أو من المدعي بالحقوق المدنية.</p>\n<p>وحيث إن الواقعة المذكورة تشكل الجريمة سالفة الوصف، وأسندت إلى المتهم بأدلة كافية، فإن المدعي يطلب إحالته إلى المحاكمة.</p>\n\n<h2>سادسًا: الطلبات</h2>\n<ol>\n  <li>تكليف المتهم بالحضور أمام محكمة الجنح المختصة لمحاكمته عن الجريمة المذكورة.</li>\n  <li>توقيع العقوبة المقررة قانونًا على المتهم.</li>\n  <li>إلزام المتهم بأن يؤدي للمدعي بالحقوق المدنية مبلغ <strong>{{civil_claim}}</strong> على سبيل التعويض المدني، مع المصاريف وأتعاب المحاماة.</li>\n</ol>\n\n<p>مقدمه المحامي/ <strong>{{lawyer_name}}</strong> — بتاريخ {{date_text}}.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">المدعي بالحقوق المدنية</span>{{plaintiff_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المحامي</span>{{lawyer_name}}</div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 232 من قانون الإجراءات الجنائية رقم 150 لسنة 1950: إحالة الدعوى إلى محكمة الجنح بتكليف المتهم بالحضور من النيابة العامة أو من المدعي بالحقوق المدنية.</li>\n    <li>ملاحظة: القانون الساري حاليًا هو القانون رقم 150 لسنة 1950، ويبدأ العمل بقانون الإجراءات الجنائية الجديد رقم 174 لسنة 2025 في 1 أكتوبر 2027، فتُراجع أرقام المواد عند التطبيق.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

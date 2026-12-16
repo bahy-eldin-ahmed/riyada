@@ -48,6 +48,10 @@
   function initIndex() {
     var input = $('#search');
     if (!input) return;
+    try {
+      var qp = new URLSearchParams(location.search).get('q');
+      if (qp) input.value = qp;
+    } catch (e) { }
     var cards = $$('[data-card]');
     var sections = $$('[data-section]');
     var emptyEl = $('#noResults');
@@ -410,8 +414,22 @@
     setTimeout(function () { try { input.focus(); } catch (e) { } }, 80);
   }
 
+  function initNav() {
+    var btn = document.getElementById('navToggle');
+    var nav = document.getElementById('mainnav');
+    if (!btn || !nav) return;
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') nav.classList.remove('open');
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     initGate();
+    initNav();
     initIndex();
     initTemplate();
     initClients();

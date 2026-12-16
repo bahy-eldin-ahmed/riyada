@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>عقد هبة — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عقد هبة</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">عقد هبة</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"gift","title":"عقد هبة","cat":"civil","desc":"تمليك مال دون عوض، مع مراعاة شكلية الورقة الرسمية.","keywords":"هبة تبرع تمليك بلا عوض منقول عقار","parties":[{"key":"donor","label":"الواهب (الطرف الأول)","map":{"name":"donor_name","capacity":"donor_capacity","nid":"donor_nid","address":"donor_address","phone":"donor_phone"}},{"key":"donee","label":"الموهوب له (الطرف الثاني)","map":{"name":"donee_name","capacity":"donee_capacity","nid":"donee_nid","address":"donee_address","phone":"donee_phone"}}],"fields":[{"k":"city","label":"مكان تحرير العقد","group":"ديباجة العقد"},{"k":"day_name","label":"يوم التحرير","group":"ديباجة العقد"},{"k":"date_text","label":"تاريخ التحرير","group":"ديباجة العقد"},{"k":"donor_name","label":"اسم الواهب","group":"الطرف الأول"},{"k":"donor_capacity","label":"صفة الواهب","group":"الطرف الأول"},{"k":"donor_nid","label":"الرقم القومي للواهب","group":"الطرف الأول"},{"k":"donor_address","label":"عنوان الواهب","group":"الطرف الأول"},{"k":"donor_phone","label":"تليفون الواهب","group":"الطرف الأول"},{"k":"donee_name","label":"اسم الموهوب له","group":"الطرف الثاني"},{"k":"donee_capacity","label":"صفة الموهوب له","group":"الطرف الثاني"},{"k":"donee_nid","label":"الرقم القومي للموهوب له","group":"الطرف الثاني"},{"k":"donee_address","label":"عنوان الموهوب له","group":"الطرف الثاني"},{"k":"donee_phone","label":"تليفون الموهوب له","group":"الطرف الثاني"},{"k":"gift_desc","label":"وصف المال الموهوب","group":"محل الهبة","type":"textarea","wide":true,"ph":"وصف تفصيلي للمال الموهوب وبياناته"},{"k":"gift_value","label":"قيمة المال الموهوب","group":"محل الهبة"},{"k":"delivery","label":"طريقة تسليم المال","group":"محل الهبة","type":"select","options":["قبض فعلي عند التوقيع","تسليم في تاريخ لاحق","تسجيل العقار بالشهر العقاري"]},{"k":"condition","label":"أي التزام يفرضه الواهب على الموهوب له","group":"محل الهبة","type":"textarea","wide":true,"ph":"يُكتب إن وجد، مثل رعاية أو تعليم"},{"k":"court_city","label":"مدينة المحكمة المختصة","group":"الاختصاص"},{"k":"witness1","label":"الشاهد الأول","group":"التوقيعات"},{"k":"witness2","label":"الشاهد الثاني","group":"التوقيعات"}],"body":"\n<p>إنه في يوم <strong>{{day_name}}</strong> الموافق <strong>{{date_text}}</strong>، تحرر هذا العقد بمدينة <strong>{{city}}</strong> بين كل من:</p>\n\n<p class=\"party\"><strong>أولًا: السيد/ {{donor_name}}</strong>، {{donor_capacity}}، المقيم في {{donor_address}}، الحامل للرقم القومي {{donor_nid}}، وهاتفه {{donor_phone}}، ويُشار إليه بـ«<strong>الواهب</strong>».</p>\n\n<p class=\"party\"><strong>ثانيًا: السيد/ {{donee_name}}</strong>، {{donee_capacity}}، المقيم في {{donee_address}}، الحامل للرقم القومي {{donee_nid}}، وهاتفه {{donee_phone}}، ويُشار إليه بـ«<strong>الموهوب له</strong>».</p>\n\n<h2>التمهيد</h2>\n<p>وحيث إن الواهب يملك المال الموصوف في البند الأول ملكية تامة، وحيث إنه يرغب في التبرع به للموهوب له دون عوض، فقد اتفق الطرفان على ما يلي، عملًا بتعريف الهبة في المادة 486 من القانون المدني، إذ هي عقد يتصرف بمقتضاه الواهب في مال له دون عوض:</p>\n\n<h2>البند الأول: محل الهبة</h2>\n<p>وهب الواهب للموهوب له، هبة نهائية بلا عوض، المال الآتي: {{gift_desc}}، وقيمته: {{gift_value}}. ويشمل ذلك ملحقاته وكل ما يعد من عناصره الجوهرية.</p>\n\n<h2>البند الثاني: التسليم والشكلية</h2>\n<p>يتم تسليم المال الموهوب على النحو الآتي: {{delivery}}. ويقر الموهوب له باستلامه المال وقبوله للهبة قبولًا صريحًا.</p>\n<p>واتفق الطرفان على أن تُستكمل شكلية الورقة الرسمية أمام الموثق أو الجهة المختصة كلما كان ذلك لازمًا لصحة الهبة أو لنفاذها في حق الغير، عملًا بالمادة 488 من القانون المدني التي توجب أن تكون الهبة بورقة رسمية وإلا وقعت باطلة، مع جواز تمام هبة المنقول بالقبض.</p>\n\n<h2>البند الثالث: الالتزامات المفروضة على الموهوب له</h2>\n<p>{{condition}}</p>\n<p>ولا يُخل ذلك بنية التبرع، إذ يجوز للواهب دون أن يتجرد عن نية التبرع أن يفرض على الموهوب له القيام بالتزام معين.</p>\n\n<h2>البند الرابع: إقرارات الواهب</h2>\n<ol>\n  <li>أنه مالك للمال الموهوب ملكية تامة خالية من كل حق للغير.</li>\n  <li>أنه كامل الأهلية، وليس محجورًا عليه ولا مريضًا مرض الموت الذي يمنع التبرع، وأن الهبة صادرة عن إرادة حرة خالية من الإكراه أو الغلط أو التدليس.</li>\n  <li>أنه لم يرتب على المال الموهوب أي تصرف لاحق ينال من ملكية الموهوب له.</li>\n</ol>\n\n<h2>البند الخامس: الرجوع في الهبة</h2>\n<p>يقر الطرفان بأن الهبة غير قابلة للرجوع فيها إلا في الأحوال التي يقررها القانون، وبخاصة في حالة عدم تنفيذ الموهوب له الالتزام المفروض عليه، أو في حالات الرفض أو عدم القبول على نحو ما تقضي به القواعد العامة.</p>\n\n<h2>البند السادس: القانون الواجب التطبيق والاختصاص</h2>\n<p>تسري على هذا العقد أحكام القانون المصري، وتختص محاكم <strong>{{court_city}}</strong> بنظر أي نزاع ينشأ عن تنفيذه أو تفسيره.</p>\n\n<h2>البند السابع: أحكام عامة</h2>\n<p>حُرر هذا العقد من {{copies}} بيد كل طرف نسخة، ولا يُعتد بأي تعديل عليه إلا إذا كان كتابةً وموقّعًا من الطرفين.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">الواهب</span>{{donor_name}}</div>\n  <div class=\"sig\"><span class=\"role\">الموهوب له</span>{{donee_name}}</div>\n</div>\n<div class=\"witness\">\n  <p><strong>الشهود:</strong></p>\n  <div class=\"sig-grid\">\n    <div class=\"sig\"><span class=\"role\">الشاهد الأول</span>{{witness1}}</div>\n    <div class=\"sig\"><span class=\"role\">الشاهد الثاني</span>{{witness2}}</div>\n  </div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 486 من القانون المدني: تعريف الهبة وجواز فرض التزام معين على الموهوب له.</li>\n    <li>المادة 488 من القانون المدني: وجوب الورقة الرسمية في الهبة وجواز القبض في المنقول.</li>\n    <li>المادتان 147 و148 من القانون المدني: العقد شريعة المتعاقدين وحسن النية في التنفيذ.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

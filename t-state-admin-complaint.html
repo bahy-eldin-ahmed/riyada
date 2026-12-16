@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>تظلم إداري قبل الطعن — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">تظلم إداري قبل الطعن</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">تظلم إداري قبل الطعن</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"state-admin-complaint","title":"تظلم إداري قبل الطعن","cat":"state","desc":"تظلم إلى الجهة الإدارية يقطع ميعاد دعوى الإلغاء.","keywords":"تظلم إداري شكوى جهة إدارية قطع الميعاد رفض","fields":[{"k":"authority","label":"الجهة الإدارية المتظلم إليها","group":"بيانات التظلم"},{"k":"authority_address","label":"عنوان الجهة","group":"بيانات التظلم"},{"k":"day_name","label":"يوم التحرير","group":"بيانات التظلم"},{"k":"date_text","label":"تاريخ التحرير","group":"بيانات التظلم"},{"k":"complainant_name","label":"اسم المتظلم","group":"المتظلم"},{"k":"complainant_capacity","label":"صفة المتظلم","group":"المتظلم"},{"k":"complainant_nid","label":"الرقم القومي للمتظلم","group":"المتظلم"},{"k":"complainant_address","label":"عنوان المتظلم","group":"المتظلم"},{"k":"complainant_phone","label":"تليفون المتظلم","group":"المتظلم"},{"k":"decision_desc","label":"القرار المتظلم منه","group":"موضوع التظلم","type":"textarea","wide":true},{"k":"decision_date","label":"تاريخ القرار أو العلم به","group":"موضوع التظلم"},{"k":"grounds","label":"أسباب التظلم","group":"موضوع التظلم","type":"textarea","wide":true},{"k":"requests","label":"الطلبات","group":"موضوع التظلم","type":"textarea","wide":true},{"k":"lawyer_name","label":"اسم المحامي","group":"التوقيعات"}],"body":"\n<p class=\"center\"><strong>تظلم إداري</strong></p>\n\n<p>إلى السيد الأستاذ/ <strong>{{authority}}</strong> — {{authority_address}}.</p>\n\n<h2>أولًا: المتظلم</h2>\n<p>السيد/ {{complainant_name}}، {{complainant_capacity}}، المقيم في {{complainant_address}}، الحامل للرقم القومي {{complainant_nid}}، وهاتفه {{complainant_phone}}.</p>\n\n<h2>ثانيًا: القرار المتظلم منه</h2>\n<p>{{decision_desc}}، الصادر بتاريخ {{decision_date}}.</p>\n\n<h2>ثالثًا: أسباب التظلم</h2>\n<p>{{grounds}}</p>\n\n<h2>رابعًا: الأساس القانوني</h2>\n<p>وحيث إن المادة 24 من قانون مجلس الدولة رقم 47 لسنة 1972 تنص على أن ميعاد رفع دعوى الإلغاء ستون يومًا من تاريخ نشر القرار الإداري المطعون فيه أو إعلان صاحب الشأن به، وأن هذا الميعاد ينقطع سريانُه بالتظلم إلى الهيئة الإدارية التي أصدرت القرار أو إلى الجهة الرئاسية المختصة.</p>\n<p>وحيث إن المادة 49 من القانون نفسه تشير إلى القرارات التي لا يقبل طلب إلغائها قبل التظلم منها إداريًا، فإن هذا التظلم يُقدَّم استيفاءً لما يقرره القانون وقطعًا للميعاد المقرر.</p>\n\n<h2>خامسًا: الطلبات</h2>\n<p>{{requests}}</p>\n<p>ولأجل ذلك يُطلب: إلغاء القرار المتظلم منه أو تعديله بما يحقق مصلحة المتظلم، وإخطاره بالنتيجة كتابةً على العنوان المذكور أعلاه.</p>\n\n<p>المتظلم/ <strong>{{complainant_name}}</strong> — المحامي/ <strong>{{lawyer_name}}</strong> — بتاريخ {{day_name}} الموافق {{date_text}}.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">المتظلم</span>{{complainant_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المحامي</span>{{lawyer_name}}</div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 24 من قانون مجلس الدولة رقم 47 لسنة 1972: انقطاع ميعاد دعوى الإلغاء بالتظلم إلى الجهة الإدارية.</li>\n    <li>المادة 49 من قانون مجلس الدولة: القرارات التي يلزم التظلم منها قبل طلب الإلغاء.</li>\n    <li>ملاحظة: يُستحسن إرسال التظلم بكتاب موصى عليه بعلم الوصول أو تسليمه بإيصال، لحفظ دليل تاريخ تقديمه.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

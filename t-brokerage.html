@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>عقد سمسرة — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عقد سمسرة</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">عقد سمسرة</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"brokerage","title":"عقد سمسرة","cat":"commercial","desc":"وسيط يقرب بين طرفين لإبرام صفقة مقابل عمولة سمسرة.","keywords":"سمسرة سمسار وسيط عمولة صفقة بيع شراء عقار","parties":[{"key":"client","label":"العميل (الطرف الأول)","map":{"name":"client_name","capacity":"client_capacity","nid":"client_nid","address":"client_address","phone":"client_phone"}},{"key":"broker","label":"السمسار (الطرف الثاني)","map":{"name":"broker_name","capacity":"broker_capacity","nid":"broker_nid","address":"broker_address","phone":"broker_phone"}}],"fields":[{"k":"city","label":"مكان تحرير العقد","group":"ديباجة العقد"},{"k":"day_name","label":"يوم التحرير","group":"ديباجة العقد"},{"k":"date_text","label":"تاريخ التحرير","group":"ديباجة العقد"},{"k":"client_name","label":"اسم العميل","group":"الطرف الأول"},{"k":"client_capacity","label":"صفة العميل","group":"الطرف الأول"},{"k":"client_nid","label":"الرقم القومي للعميل","group":"الطرف الأول"},{"k":"client_address","label":"عنوان العميل","group":"الطرف الأول"},{"k":"client_phone","label":"تليفون العميل","group":"الطرف الأول"},{"k":"broker_name","label":"اسم السمسار","group":"الطرف الثاني"},{"k":"broker_capacity","label":"صفة السمسار","group":"الطرف الثاني"},{"k":"broker_nid","label":"الرقم القومي للسمسار","group":"الطرف الثاني"},{"k":"broker_address","label":"عنوان السمسار","group":"الطرف الثاني"},{"k":"broker_phone","label":"تليفون السمسار","group":"الطرف الثاني"},{"k":"deal_desc","label":"الصفقة المطلوبة","group":"الصفقة والعمولة","type":"textarea","wide":true,"ph":"بيع/شراء/إيجار عقار أو منقول بوصفه"},{"k":"duration","label":"مدة التكليف","group":"الصفقة والعمولة"},{"k":"commission","label":"العمولة","group":"الصفقة والعمولة","ph":"2% من قيمة الصفقة"},{"k":"commission_party","label":"من يتحمل العمولة","group":"الصفقة والعمولة","type":"select","options":["العميل وحده","الطرفان مناصفة","بحسب ما يتفق عليه عند إبرام الصفقة"]},{"k":"expenses","label":"المصاريف","group":"الصفقة والعمولة","type":"textarea","wide":true,"ph":"يسترد السمسار مصاريفه فقط إذا اتفق على ذلك"},{"k":"court_city","label":"مدينة المحكمة المختصة","group":"الاختصاص"},{"k":"witness1","label":"الشاهد الأول","group":"التوقيعات"},{"k":"witness2","label":"الشاهد الثاني","group":"التوقيعات"}],"body":"\n<p>إنه في يوم <strong>{{day_name}}</strong> الموافق <strong>{{date_text}}</strong>، تحرر هذا العقد بمدينة <strong>{{city}}</strong> بين كل من:</p>\n\n<p class=\"party\"><strong>أولًا: السيد/ {{client_name}}</strong>، {{client_capacity}}، المقيم في {{client_address}}، الحامل للرقم القومي {{client_nid}}، وهاتفه {{client_phone}}، ويُشار إليه بـ«<strong>العميل</strong>».</p>\n\n<p class=\"party\"><strong>ثانيًا: السيد/ {{broker_name}}</strong>، {{broker_capacity}}، المقيم في {{broker_address}}، الحامل للرقم القومي {{broker_nid}}، وهاتفه {{broker_phone}}، ويُشار إليه بـ«<strong>السمسار</strong>».</p>\n\n<h2>التمهيد</h2>\n<p>وحيث إن العميل يرغب في إبرام الصفقة الموصوفة أدناه، وحيث إن السمسار يعمل في الوساطة بين المتعاقدين، فقد اتفق الطرفان على ما يلي، وتُعد السمسرة عملًا تجاريًا إذا كانت مزاولته على وجه الاحتراف وفقًا للقانون التجاري:</p>\n\n<h2>البند الأول: الصفقة</h2>\n<p>يلتزم السمسار بالبحث عن طرف آخر لإبرام الصفقة الآتية: {{deal_desc}}، وذلك خلال مدة: {{duration}}. ويلتزم السمسار ببذل الجهد المعتاد في التعريف بالصفقة والتقريب بين الطرفين.</p>\n\n<h2>البند الثاني: العمولة</h2>\n<p>يستحق السمسار عمولة قدرها: <strong>{{commission}}</strong> من قيمة الصفقة، ويتحملها: {{commission_party}}. ولا تستحق العمولة إلا إذا تمت الصفقة بوساطة السمسار وبسبب جهده.</p>\n<p>وإذا لم يُعيَّن أجر السمسار في الاتفاق وجب تعيينه وفقًا لما يقضي به العرف، فإن لم يوجد عرف قدّره القاضي تبعًا لما بذله السمسار من جهد وما استغرقه من وقت في القيام بالعمل المكلف به، طبقًا للمادة 193 من القانون التجاري.</p>\n\n<h2>البند الثالث: المصاريف</h2>\n<p>{{expenses}}. ولا يجوز للسمسار استرداد المصاريف التي أنفقها في تنفيذ العمل المكلف به إلا إذا اتفق على ذلك، وفي هذه الحالة يستحق السمسار المصاريف ولو لم يبرم العقد، طبقًا للمادة 199 من القانون التجاري.</p>\n\n<h2>البند الرابع: التزامات السمسار</h2>\n<ol>\n  <li>بذل العناية اللازمة في التعريف بالصفقة والتقريب بين الطرفين.</li>\n  <li>إبلاغ العميل بكل معلومة جوهرية عن الطرف الآخر أو عن الصفقة أو عن العقار أو المال محل التعاقد.</li>\n  <li>عدم التعاقد مع نفسه، وعدم الجمع بين مصلحتين متعارضتين دون إفصاح كتابي للطرفين.</li>\n  <li>المحافظة على سرية بيانات العميل وعدم إفشائها للغير.</li>\n</ol>\n\n<h2>البند الخامس: التزامات العميل</h2>\n<ol>\n  <li>سداد العمولة عند إبرام الصفقة وفقًا للبند الثاني.</li>\n  <li>عدم إبرام الصفقة مع الطرف الذي عرّفه به السمسار بطريق مباشر أو غير مباشر للتهرب من سداد العمولة.</li>\n  <li>إبلاغ السمسار كتابةً بما تم من تعاقد أو بما طرأ من تغيير في شروط الصفقة.</li>\n</ol>\n\n<h2>البند السادس: انتهاء العقد</h2>\n<p>ينتهي هذا العقد بانقضاء مدته، أو بإبرام الصفقة، أو باتفاق الطرفين كتابةً. ولا يستحق السمسار عمولة عن صفقة أُبرمت بعد انتهاء مدة التكليف ما لم تكن قد تمت بسبب جهده وخلال المدة المتفق عليها.</p>\n\n<h2>البند السابع: الفسخ والتعويض</h2>\n<p>إذا أخل أحد الطرفين بالتزاماته جاز للطرف الآخر بعد أعذاره كتابةً طلب التنفيذ أو الفسخ مع التعويض طبقًا للمادة 157 من القانون المدني.</p>\n\n<h2>البند الثامن: القانون الواجب التطبيق والاختصاص</h2>\n<p>تسري على هذا العقد أحكام القانون المصري، وتختص محاكم <strong>{{court_city}}</strong> بنظر أي نزاع ينشأ عن تنفيذه أو تفسيره.</p>\n\n<h2>البند التاسع: أحكام عامة</h2>\n<p>حُرر هذا العقد من {{copies}} بيد كل طرف نسخة للعمل بمقتضاها.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">العميل</span>{{client_name}}</div>\n  <div class=\"sig\"><span class=\"role\">السمسار</span>{{broker_name}}</div>\n</div>\n<div class=\"witness\">\n  <p><strong>الشهود:</strong></p>\n  <div class=\"sig-grid\">\n    <div class=\"sig\"><span class=\"role\">الشاهد الأول</span>{{witness1}}</div>\n    <div class=\"sig\"><span class=\"role\">الشاهد الثاني</span>{{witness2}}</div>\n  </div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 193 من القانون التجاري رقم 17 لسنة 1999: تعيين أجر السمسار وفق العرف أو تقدير القاضي.</li>\n    <li>المادة 199 من القانون التجاري: استرداد السمسار لمصاريفه عند الاتفاق.</li>\n    <li>المادة 5 من القانون التجاري: السمسرة من الأعمال التجارية إذا زاولها الشخص على وجه الاحتراف.</li>\n    <li>المادة 157 من القانون المدني: الفسخ بعد الأعذار والتعويض.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

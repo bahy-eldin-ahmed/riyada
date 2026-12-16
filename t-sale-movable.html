@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>عقد بيع منقول — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عقد بيع منقول</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">عقد بيع منقول</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"sale-movable","title":"عقد بيع منقول","cat":"civil","desc":"بيع شيء منقول محدد بذاته بثمن مقطوع، مع تسليم وضمان.","keywords":"بيع منقول سيارة أجهزة أثاث ملكية تسليم ثمن ضمان عيوب","parties":[{"key":"seller","label":"البائع (الطرف الأول)","map":{"name":"seller_name","capacity":"seller_capacity","nid":"seller_nid","address":"seller_address","phone":"seller_phone"}},{"key":"buyer","label":"المشتري (الطرف الثاني)","map":{"name":"buyer_name","capacity":"buyer_capacity","nid":"buyer_nid","address":"buyer_address","phone":"buyer_phone"}}],"fields":[{"k":"city","label":"مكان تحرير العقد","group":"ديباجة العقد","ph":"القاهرة"},{"k":"day_name","label":"يوم التحرير","group":"ديباجة العقد","ph":"الثلاثاء"},{"k":"date_text","label":"تاريخ التحرير","group":"ديباجة العقد","ph":"15 ديسمبر 2026"},{"k":"seller_name","label":"اسم البائع","group":"الطرف الأول","ph":"الاسم الرباعي"},{"k":"seller_capacity","label":"صفة البائع","group":"الطرف الأول","ph":"بصفته الشخصية / مدير شركة…"},{"k":"seller_nid","label":"الرقم القومي للبائع","group":"الطرف الأول","ph":"14 رقمًا"},{"k":"seller_address","label":"عنوان البائع","group":"الطرف الأول","ph":"العنوان بالتفصيل"},{"k":"seller_phone","label":"تليفون البائع","group":"الطرف الأول"},{"k":"buyer_name","label":"اسم المشتري","group":"الطرف الثاني","ph":"الاسم الرباعي"},{"k":"buyer_capacity","label":"صفة المشتري","group":"الطرف الثاني"},{"k":"buyer_nid","label":"الرقم القومي للمشتري","group":"الطرف الثاني"},{"k":"buyer_address","label":"عنوان المشتري","group":"الطرف الثاني"},{"k":"buyer_phone","label":"تليفون المشتري","group":"الطرف الثاني"},{"k":"item_desc","label":"وصف المبيع","group":"محل البيع والثمن","ph":"سيارة ماركة… موديل…","wide":true},{"k":"item_details","label":"بيانات المبيع ومواصفاته","group":"محل البيع والثمن","ph":"رقم الشاسيه، اللون، سنة الصنع، الحالة","type":"textarea","wide":true},{"k":"price","label":"الثمن (رقمًا)","group":"محل البيع والثمن","ph":"250000"},{"k":"price_words","label":"الثمن (كتابة)","group":"محل البيع والثمن","ph":"مائتان وخمسون ألفًا"},{"k":"pay_method","label":"طريقة السداد","group":"محل البيع والثمن","type":"select","options":["دفعة واحدة عند التوقيع","دفعة عند التوقيع والباقي عند التسليم","على أقساط"]},{"k":"pay_details","label":"تفصيل السداد","group":"محل البيع والثمن","type":"textarea","wide":true,"ph":"يُسدد مبلغ … عند التوقيع، والباقي … عند التسليم"},{"k":"delivery_place","label":"مكان التسليم","group":"التسليم","ph":"مقر البائع / العنوان"},{"k":"delivery_date","label":"تاريخ التسليم","group":"التسليم","ph":"20 ديسمبر 2026"},{"k":"penalty","label":"التعويض الاتفاقي عند الإخلال","group":"الفسخ والتعويض","ph":"10% من الثمن"},{"k":"court_city","label":"مدينة المحكمة المختصة","group":"الاختصاص","ph":"القاهرة"},{"k":"copies","label":"عدد نسخ العقد","group":"أحكام عامة","ph":"نسختين"}],"body":"\n<p>إنه في يوم <strong>{{day_name}}</strong> الموافق <strong>{{date_text}}</strong>، تحرر هذا العقد بمدينة <strong>{{city}}</strong> بين كل من:</p>\n\n<p class=\"party\"><strong>أولًا: السيد/ {{seller_name}}</strong>، {{seller_capacity}}، المقيم في {{seller_address}}، الحامل للرقم القومي {{seller_nid}}، وهاتفه {{seller_phone}}، ويُشار إليه في هذا العقد بـ«<strong>البائع</strong>».</p>\n\n<p class=\"party\"><strong>ثانيًا: السيد/ {{buyer_name}}</strong>، {{buyer_capacity}}، المقيم في {{buyer_address}}، الحامل للرقم القومي {{buyer_nid}}، وهاتفه {{buyer_phone}}، ويُشار إليه في هذا العقد بـ«<strong>المشتري</strong>».</p>\n\n<h2>التمهيد</h2>\n<p>وحيث إن البائع يملك المبيع الموصوف في البند الأول ملكية تامة خالية من كل حق عيني أو شخصي للغير، وحيث إن المشتري راغب في شراء هذا المبيع بثمن مقطوع يتفق عليه الطرفان، فقد اتفقا على ما يلي:</p>\n\n<h2>البند الأول: محل البيع</h2>\n<p>باع البائع للمشتري بيعًا باتًا نهائيًا المبيع الآتي: {{item_desc}}، وبياناته ومواصفاته: {{item_details}}.</p>\n<p>ويقر المشتري بأنه عاين المبيع معاينة تامة نافية للجهالة، وعلم بمواصفاته وحالته علمًا كافيًا، طبقًا لما تقضي به المادة 419 من القانون المدني، ويسقط حقه في طلب إبطال البيع بدعوى عدم العلم بالمبيع.</p>\n\n<h2>البند الثاني: الثمن</h2>\n<p>اتفق الطرفان على أن يكون ثمن المبيع مبلغ <strong>{{price}} جنيهًا مصريًا</strong> (فقط {{price_words}} جنيهًا مصريًا لا غير)، ويُسدد على النحو الآتي: {{pay_method}}. {{pay_details}}</p>\n<p>ويلتزم المشتري بسداد الثمن في المواعيد المتفق عليها، ويستحق البائع عن التأخر في السداد الفوائد القانونية المقررة في المادة 226 من القانون المدني، دون إخلال بحقه في الفسخ.</p>\n\n<h2>البند الثالث: التسليم وانتقال الملكية</h2>\n<p>يلتزم البائع بتسليم المبيع للمشتري في {{delivery_place}} بتاريخ {{delivery_date}}، ويلتزم بما هو ضروري لنقل الحق المبيع إلى المشتري، وأن يكف عن كل عمل من شأنه أن يجعل هذا النقل مستحيلًا أو عسيرًا، طبقًا للمادة 428 من القانون المدني.</p>\n<p>وتنتقل ملكية المبيع وتبعة الهلاك إلى المشتري من تاريخ التسليم الفعلي، ويكون للمشتري ثمر المبيع ونماؤه من ذلك التاريخ.</p>\n\n<h2>البند الرابع: التزامات الطرفين</h2>\n<ol>\n  <li><strong>التزامات البائع:</strong> تسليم المبيع بحالته المتفق عليها، وتسليم مستنداته وملحقاته، وضمان الاستحقاق، والامتناع عن أي تصرف ينال من ملكية المشتري.</li>\n  <li><strong>التزامات المشتري:</strong> سداد الثمن في المواعيد المتفق عليها، واستلام المبيع في التاريخ المحدد، وتحمل نفقات النقل والترخيص إن وُجدت، ما لم يتفق على غير ذلك.</li>\n</ol>\n\n<h2>البند الخامس: الضمانات</h2>\n<p>يضمن البائع ما في المبيع من عيوب خفية تنقص من قيمته أو من نفعه بحسب الغاية المقصودة منه، طبقًا للمادتين 447 و448 من القانون المدني، ويلتزم برد الثمن أو تخفيضه أو التعويض بحسب الأحوال.</p>\n<p>واتفق الطرفان على أن مدة مطالبة المشتري بالعيوب الخفية هي {{warranty_period}} من تاريخ التسليم، مع عدم الإخلال بحق المشتري إذا أثبت أن البائع تعمد إخفاء العيب، إذ يقع باطلًا كل شرط يسقط الضمان في هذه الحالة وفقًا للمادة 453 من القانون المدني.</p>\n\n<h2>البند السادس: الفسخ والتعويض</h2>\n<p>إذا لم يفِ أحد الطرفين بالتزاماته جاز للطرف الآخر، بعد أعذاره كتابةً، أن يطلب تنفيذ العقد أو فسخه مع التعويض في الحالتين إن كان له مقتضى، طبقًا للمادة 157 من القانون المدني. واتفق الطرفان على أن يكون العقد مفسوخًا من تلقاء نفسه دون حاجة إلى حكم قضائي إذا استمر الإخلال {{grace_days}} يومًا من تاريخ الأعذار، وذلك عملًا بالمادة 158 من القانون المدني، دون إخلال بحق الطرف المتضرر في التعويض الاتفاقي المتفق عليه وهو {{penalty}}.</p>\n\n<h2>البند السابع: القانون الواجب التطبيق والاختصاص</h2>\n<p>تسري على هذا العقد أحكام القانون المصري، وتختص محاكم <strong>{{court_city}}</strong> بنظر أي نزاع ينشأ عن تنفيذه أو تفسيره، دون إخلال بالقواعد الآمرة المتعلقة بالاختصاص.</p>\n\n<h2>البند الثامن: أحكام عامة</h2>\n<p>حُرر هذا العقد من {{copies}}، بيد كل طرف نسخة للعمل بمقتضاها. ولا يُعتد بأي تعديل أو إضافة إلا إذا كان كتابةً وموقّعًا من الطرفين. وتُعد الإخطارات المرسلة إلى العناوين المذكورة في صدر هذا العقد صحيحة ومنتجة لأثرها القانوني، ما لم يُخطر الطرف الآخر كتابةً بتغييرها.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">البائع</span>{{seller_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المشتري</span>{{buyer_name}}</div>\n</div>\n<div class=\"witness\">\n  <p><strong>الشهود:</strong></p>\n  <div class=\"sig-grid\">\n    <div class=\"sig\"><span class=\"role\">الشاهد الأول</span>{{witness1}}</div>\n    <div class=\"sig\"><span class=\"role\">الشاهد الثاني</span>{{witness2}}</div>\n  </div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 418 من القانون المدني: البيع عقد يلتزم به البائع بنقل ملكية شيء أو حق مالي آخر للمشتري مقابل ثمن.</li>\n    <li>المادة 419 من القانون المدني: وجوب علم المشتري بالمبيع علمًا كافيًا.</li>\n    <li>المادة 428 من القانون المدني: التزام البائع بما هو ضروري لنقل الحق المبيع.</li>\n    <li>المادتان 447 و453 من القانون المدني: ضمان العيوب الخفية والاتفاق على زيادته أو نقصه.</li>\n    <li>المادتان 157 و158 من القانون المدني: الفسخ بعد الأعذار والفسخ التلقائي بالاتفاق.</li>\n    <li>المادتان 223 و226 من القانون المدني: التعويض الاتفاقي والفوائد القانونية عند التأخر.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

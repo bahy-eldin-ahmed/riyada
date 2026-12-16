@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>عقد مقاولة — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عقد مقاولة</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">عقد مقاولة</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"contracting","title":"عقد مقاولة","cat":"civil","desc":"تنفيذ أعمال بناء أو تشطيبات أو توريد وتركيب مقابل أجر.","keywords":"مقاولة بناء تشطيب ترميم أعمال أجر مهندس ضمان عيوب","parties":[{"key":"owner","label":"رب العمل (الطرف الأول)","map":{"name":"owner_name","capacity":"owner_capacity","nid":"owner_nid","address":"owner_address","phone":"owner_phone"}},{"key":"contractor","label":"المقاول (الطرف الثاني)","map":{"name":"contractor_name","capacity":"contractor_capacity","nid":"contractor_nid","address":"contractor_address","phone":"contractor_phone"}}],"fields":[{"k":"city","label":"مكان تحرير العقد","group":"ديباجة العقد"},{"k":"day_name","label":"يوم التحرير","group":"ديباجة العقد"},{"k":"date_text","label":"تاريخ التحرير","group":"ديباجة العقد"},{"k":"owner_name","label":"اسم رب العمل","group":"الطرف الأول"},{"k":"owner_capacity","label":"صفة رب العمل","group":"الطرف الأول"},{"k":"owner_nid","label":"الرقم القومي لرب العمل","group":"الطرف الأول"},{"k":"owner_address","label":"عنوان رب العمل","group":"الطرف الأول"},{"k":"owner_phone","label":"تليفون رب العمل","group":"الطرف الأول"},{"k":"contractor_name","label":"اسم المقاول","group":"الطرف الثاني"},{"k":"contractor_capacity","label":"صفة المقاول","group":"الطرف الثاني"},{"k":"contractor_nid","label":"الرقم القومي للمقاول","group":"الطرف الثاني"},{"k":"contractor_address","label":"عنوان المقاول","group":"الطرف الثاني"},{"k":"contractor_phone","label":"تليفون المقاول","group":"الطرف الثاني"},{"k":"works_desc","label":"وصف الأعمال المتفق عليها","group":"محل المقاولة والأجر","type":"textarea","wide":true,"ph":"أعمال بناء / تشطيب / ترميم بمكان…"},{"k":"works_site","label":"مكان تنفيذ الأعمال","group":"محل المقاولة والأجر"},{"k":"specs","label":"المواصفات والتصميمات","group":"محل المقاولة والأجر","type":"textarea","wide":true,"ph":"المواصفات الفنية والخرائط الملحقة"},{"k":"price","label":"قيمة الأعمال (رقمًا)","group":"محل المقاولة والأجر"},{"k":"price_words","label":"قيمة الأعمال (كتابة)","group":"محل المقاولة والأجر"},{"k":"pay_details","label":"طريقة السداد والدفعات","group":"محل المقاولة والأجر","type":"textarea","wide":true},{"k":"start_date","label":"تاريخ بدء الأعمال","group":"المدة"},{"k":"end_date","label":"تاريخ الانتهاء المتفق عليه","group":"المدة"},{"k":"penalty","label":"التعويض الاتفاقي عن التأخير","group":"الفسخ والتعويض"},{"k":"warranty","label":"مدة الضمان","group":"الضمان","ph":"سنة / عشر سنوات للمنشآت"},{"k":"court_city","label":"مدينة المحكمة المختصة","group":"الاختصاص"},{"k":"witness1","label":"الشاهد الأول","group":"التوقيعات"},{"k":"witness2","label":"الشاهد الثاني","group":"التوقيعات"}],"body":"\n<p>إنه في يوم <strong>{{day_name}}</strong> الموافق <strong>{{date_text}}</strong>، تحرر هذا العقد بمدينة <strong>{{city}}</strong> بين كل من:</p>\n\n<p class=\"party\"><strong>أولًا: السيد/ {{owner_name}}</strong>، {{owner_capacity}}، المقيم في {{owner_address}}، الحامل للرقم القومي {{owner_nid}}، وهاتفه {{owner_phone}}، ويُشار إليه بـ«<strong>رب العمل</strong>».</p>\n\n<p class=\"party\"><strong>ثانيًا: السيد/ {{contractor_name}}</strong>، {{contractor_capacity}}، المقيم في {{contractor_address}}، الحامل للرقم القومي {{contractor_nid}}، وهاتفه {{contractor_phone}}، ويُشار إليه بـ«<strong>المقاول</strong>».</p>\n\n<h2>التمهيد</h2>\n<p>وحيث إن رب العمل يرغب في تنفيذ الأعمال الموصوفة في البند الأول، وحيث إن المقاول تعهد بتنفيذها لقاء أجر، فقد اتفق الطرفان على ما يلي:</p>\n\n<h2>البند الأول: محل المقاولة</h2>\n<p>تعهد المقاول بأن يقدم لرب العمل صنعًا أو أداء عمل مقابل أجر، وذلك في الأعمال الآتية: {{works_desc}}، في المكان: {{works_site}}، وطبقًا للمواصفات والتصميمات الآتية: {{specs}}.</p>\n<p>ويسري على هذا العقد تعريف عقد المقاولة الوارد في المادة 646 من القانون المدني، إذ هو عقد يتعهد بمقتضاه أحد المتعاقدين أن يصنع شيئًا أو يؤدي عملًا لقاء أجر يتعهد به المتعاقد الآخر.</p>\n\n<h2>البند الثاني: الأجر</h2>\n<p>اتفق الطرفان على أن يكون أجر المقاول مبلغ <strong>{{price}} جنيهًا مصريًا</strong> (فقط {{price_words}} جنيهًا مصريًا لا غير)، ويُسدد على النحو الآتي: {{pay_details}}.</p>\n<p>وإذا تبين أثناء العمل ضرورة تجاوز التقدير المتفق عليه تجاوزًا محسوسًا، وجب على المقاول إخطار رب العمل فورًا بذلك وبيان مقدار ما يتوقعه من زيادة، وفقًا للمادة 657 من القانون المدني.</p>\n\n<h2>البند الثالث: مدة التنفيذ</h2>\n<p>يلتزم المقاول ببدء الأعمال في {{start_date}} وإتمامها في {{end_date}}، ولا يجوز تمديد المدة إلا لسبب لا يد له فيه أو بموافقة كتابية من رب العمل.</p>\n\n<h2>البند الرابع: التزامات المقاول</h2>\n<ol>\n  <li>تنفيذ الأعمال طبقًا للمواصفات والتصميمات المتفق عليها وبأصول الصناعة المتعارف عليها.</li>\n  <li>توفير المواد والعمالة والمعدات اللازمة، ما لم يتفق على أن يوردها رب العمل.</li>\n  <li>إخطار رب العمل بأي عيب في الأرض أو في المواد الموردة أو بأي ظرف يعيق التنفيذ.</li>\n  <li>إزالة المخلفات وترك المكان نظيفًا بعد إتمام الأعمال.</li>\n  <li>إصلاح كل عيب يظهر في العمل ويكون ناشئًا عن تنفيذه أو عن المواد التي استخدمها.</li>\n</ol>\n\n<h2>البند الخامس: التزامات رب العمل</h2>\n<ol>\n  <li>سداد الأجر في المواعيد المتفق عليها.</li>\n  <li>تمكين المقاول من مكان العمل ومن البيانات والتصميمات اللازمة.</li>\n  <li>استلام العمل عند إتمامه وفق الشروط المتفق عليها، دون تعسف في رفض الاستلام.</li>\n</ol>\n\n<h2>البند السادس: الضمانات</h2>\n<p>يضمن المقاول سلامة العمل وصلاحيته للغرض المقصود منه مدة {{warranty}} من تاريخ الاستلام. ويضمن المهندس المعماري والمقاول متضامنين ما يحدث خلال عشر سنوات من تهدم كلي أو جزئي فيما شيدوه من مبان أو منشآت ثابتة، طبقًا للمادة 651 من القانون المدني، ويقع باطلًا كل شرط يقصد به إعفاء المقاول من هذا الضمان أو الحد منه وفقًا للمادة 653 من القانون المدني.</p>\n<p>ويجوز لرب العمل حجز نسبة من الأجر كضمان لحسن التنفيذ تُرد للمقاول بعد انقضاء مدة الضمان، وهي: {{retention}}.</p>\n\n<h2>البند السابع: الفسخ والتعويض</h2>\n<p>لكل من الطرفين طلب فسخ العقد إذا أخل الطرف الآخر بالتزاماته، بعد أعذاره كتابةً، طبقًا للمادة 157 من القانون المدني. واتفق الطرفان على تعويض اتفاقي عن التأخير قدره {{penalty}} عن كل يوم تأخير، مع مراعاة حق القاضي في تخفيض التعويض وفقًا للمادة 224 من القانون المدني.</p>\n<p>ويجوز لرب العمل أن يتحلل من العقد ويوقف التنفيذ في أي وقت قبل إتمامه، على أن يعوض المقاول عن جميع ما أنفقه من المصروفات وما أنجزه من الأعمال وما كان يستطيع كسبه لو أتم العمل، طبقًا للمادة 663 من القانون المدني.</p>\n\n<h2>البند الثامن: القانون الواجب التطبيق والاختصاص</h2>\n<p>تسري على هذا العقد أحكام القانون المصري، وتختص محاكم <strong>{{court_city}}</strong> بنظر أي نزاع ينشأ عن تنفيذه أو تفسيره.</p>\n\n<h2>البند التاسع: أحكام عامة</h2>\n<p>حُرر هذا العقد من {{copies}} بيد كل طرف نسخة، وتُعد الملاحق والتصميمات والمواصفات الموقعة من الطرفين جزءًا لا يتجزأ من العقد.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">رب العمل</span>{{owner_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المقاول</span>{{contractor_name}}</div>\n</div>\n<div class=\"witness\">\n  <p><strong>الشهود:</strong></p>\n  <div class=\"sig-grid\">\n    <div class=\"sig\"><span class=\"role\">الشاهد الأول</span>{{witness1}}</div>\n    <div class=\"sig\"><span class=\"role\">الشاهد الثاني</span>{{witness2}}</div>\n  </div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 646 من القانون المدني: تعريف عقد المقاولة.</li>\n    <li>المادة 651 من القانون المدني: ضمان المهندس المعماري والمقاول لمدة عشر سنوات عن التهدم الكلي أو الجزئي.</li>\n    <li>المادة 653 من القانون المدني: بطلان شرط الإعفاء من ضمان العيوب.</li>\n    <li>المادة 657 من القانون المدني: تجاوز المقايسة وإخطار رب العمل.</li>\n    <li>المادة 663 من القانون المدني: تحلل رب العمل من العقد وتعويض المقاول.</li>\n    <li>المادتان 157 و224 من القانون المدني: الفسخ بعد الأعذار وتخفيض التعويض الاتفاقي.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

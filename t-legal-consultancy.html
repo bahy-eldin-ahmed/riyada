@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>عقد استشارات قانونية — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عقد استشارات قانونية</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">عقد استشارات قانونية</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"legal-consultancy","title":"عقد استشارات قانونية","cat":"commercial","desc":"تقديم استشارات ومتابعة قانونية دورية مقابل أجر شهري أو مقطوع.","keywords":"استشارات قانونية محامٍ أتعاب متابعة عقود رأي قانوني","parties":[{"key":"client","label":"العميل (الطرف الأول)","map":{"name":"client_name","capacity":"client_capacity","nid":"client_nid","address":"client_address","phone":"client_phone"}},{"key":"office","label":"المستشار (الطرف الثاني)","map":{"name":"counsel_name","capacity":"counsel_capacity","nid":"counsel_nid","address":"counsel_address","phone":"counsel_phone"}}],"fields":[{"k":"city","label":"مكان تحرير العقد","group":"ديباجة العقد"},{"k":"day_name","label":"يوم التحرير","group":"ديباجة العقد"},{"k":"date_text","label":"تاريخ التحرير","group":"ديباجة العقد"},{"k":"client_name","label":"اسم العميل","group":"الطرف الأول"},{"k":"client_capacity","label":"صفة العميل","group":"الطرف الأول"},{"k":"client_nid","label":"الرقم القومي / السجل التجاري","group":"الطرف الأول"},{"k":"client_address","label":"عنوان العميل","group":"الطرف الأول"},{"k":"client_phone","label":"تليفون العميل","group":"الطرف الأول"},{"k":"counsel_name","label":"اسم المستشار","group":"الطرف الثاني"},{"k":"counsel_capacity","label":"صفة المستشار","group":"الطرف الثاني"},{"k":"counsel_nid","label":"الرقم القومي للمستشار","group":"الطرف الثاني"},{"k":"counsel_address","label":"عنوان المستشار","group":"الطرف الثاني"},{"k":"counsel_phone","label":"تليفون المستشار","group":"الطرف الثاني"},{"k":"scope","label":"نطاق الأعمال الاستشارية","group":"محل العقد والأتعاب","type":"textarea","wide":true},{"k":"duration","label":"مدة العقد","group":"محل العقد والأتعاب"},{"k":"fees","label":"الأتعاب","group":"محل العقد والأتعاب"},{"k":"fees_cycle","label":"دورية السداد","group":"محل العقد والأتعاب","type":"select","options":["شهريًا","ربع سنوي","دفعة واحدة مقدمًا","على مراحل"]},{"k":"expenses","label":"المصاريف والرسوم","group":"محل العقد والأتعاب","type":"textarea","wide":true,"ph":"رسوم قضائية، انتقالات، ترجمة…"},{"k":"court_city","label":"مدينة المحكمة المختصة","group":"الاختصاص"},{"k":"witness1","label":"الشاهد الأول","group":"التوقيعات"},{"k":"witness2","label":"الشاهد الثاني","group":"التوقيعات"}],"body":"\n<p>إنه في يوم <strong>{{day_name}}</strong> الموافق <strong>{{date_text}}</strong>، تحرر هذا العقد بمدينة <strong>{{city}}</strong> بين كل من:</p>\n\n<p class=\"party\"><strong>أولًا: السيد/ {{client_name}}</strong>، {{client_capacity}}، المقيم في {{client_address}}، الحامل للرقم القومي/السجل {{client_nid}}، وهاتفه {{client_phone}}، ويُشار إليه بـ«<strong>العميل</strong>».</p>\n\n<p class=\"party\"><strong>ثانيًا: السيد/ {{counsel_name}}</strong>، {{counsel_capacity}}، المقيم في {{counsel_address}}، الحامل للرقم القومي {{counsel_nid}}، وهاتفه {{counsel_phone}}، ويُشار إليه بـ«<strong>المستشار</strong>».</p>\n\n<h2>التمهيد</h2>\n<p>وحيث إن العميل يرغب في الاستعانة بالمستشار في الأعمال القانونية الموصوفة أدناه، وحيث إن المستشار قبل ذلك، فقد اتفق الطرفان على ما يلي، ويُعد هذا العقد من عقود المقاولة في نطاق أداء عمل لقاء أجر وفق المادة 646 من القانون المدني:</p>\n\n<h2>البند الأول: نطاق الأعمال</h2>\n<p>يلتزم المستشار بتقديم الأعمال الآتية: {{scope}}، وذلك على مدار مدة العقد ووفق ما يطلبه العميل في حدود هذا النطاق.</p>\n\n<h2>البند الثاني: مدة العقد</h2>\n<p>مدة هذا العقد: {{duration}}، ويبدأ العمل به من تاريخ التوقيع، ويُجدد باتفاق كتابي بين الطرفين.</p>\n\n<h2>البند الثالث: الأتعاب والمصاريف</h2>\n<p>اتفق الطرفان على أتعاب قدرها: {{fees}}، تُسدد {{fees_cycle}}. وتُسدد المصاريف والرسوم الفعلية على النحو الآتي: {{expenses}}.</p>\n<p>ويستحق المستشار أتعابه عن الأعمال المتفق عليها فقط، ولا يجوز له المطالبة بأي مبلغ إضافي دون موافقة كتابية مسبقة من العميل.</p>\n\n<h2>البند الرابع: التزامات المستشار</h2>\n<ol>\n  <li>بذل العناية اللازمة في أداء الأعمال المتفق عليها، وتقديم الرأي القانوني المكتوب متى طُلب منه ذلك.</li>\n  <li>المحافظة على سرية معلومات العميل وأوراقه، وعدم إفشائها للغير إلا بإذن كتابي أو بإلزام قانوني.</li>\n  <li>إخطار العميل بأي تطور جوهري في الموضوعات الموكلة إليه، وتقديم حساب عن الأعمال عند الطلب.</li>\n  <li>عدم قبول أعمال تتعارض مع مصلحة العميل في الموضوعات الموكلة إليه.</li>\n</ol>\n\n<h2>البند الخامس: التزامات العميل</h2>\n<ol>\n  <li>سداد الأتعاب في المواعيد المتفق عليها.</li>\n  <li>تمكين المستشار من المستندات والمعلومات اللازمة لأداء العمل.</li>\n  <li>عدم مطالبة المستشار بأعمال تخرج عن نطاق هذا العقد إلا باتفاق كتابي على الأتعاب.</li>\n</ol>\n\n<h2>البند السادس: الفسخ والتعويض</h2>\n<p>يجوز لكل طرف إنهاء هذا العقد بإخطار كتابي للطرف الآخر قبل {{notice_days}} يومًا. وإذا أخل أحد الطرفين بالتزاماته جاز للطرف الآخر بعد أعذاره كتابةً طلب التنفيذ أو الفسخ مع التعويض طبقًا للمادة 157 من القانون المدني، مع استحقاق المستشار لأتعابه عن الأعمال المنفذة فعليًا حتى تاريخ الإنهاء.</p>\n\n<h2>البند السابع: القانون الواجب التطبيق والاختصاص</h2>\n<p>تسري على هذا العقد أحكام القانون المصري، وتختص محاكم <strong>{{court_city}}</strong> بنظر أي نزاع ينشأ عن تنفيذه أو تفسيره.</p>\n\n<h2>البند الثامن: أحكام عامة</h2>\n<p>حُرر هذا العقد من {{copies}} بيد كل طرف نسخة للعمل بمقتضاها.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">العميل</span>{{client_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المستشار</span>{{counsel_name}}</div>\n</div>\n<div class=\"witness\">\n  <p><strong>الشهود:</strong></p>\n  <div class=\"sig-grid\">\n    <div class=\"sig\"><span class=\"role\">الشاهد الأول</span>{{witness1}}</div>\n    <div class=\"sig\"><span class=\"role\">الشاهد الثاني</span>{{witness2}}</div>\n  </div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 646 من القانون المدني: المقاولة، وهي عقد يتعهد بمقتضاه أحد المتعاقدين بأداء عمل لقاء أجر.</li>\n    <li>المادتان 147 و148 من القانون المدني: العقد شريعة المتعاقدين وتنفيذه بحسن نية.</li>\n    <li>المادة 157 من القانون المدني: الفسخ بعد الأعذار والتعويض.</li>\n    <li>قواعد آداب المهنة وقانون المحاماة: تُراعى عند تنظيم العلاقة مع المحامي.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

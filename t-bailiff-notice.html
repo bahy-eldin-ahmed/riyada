@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>إنذار على يد محضر — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">إنذار على يد محضر</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">إنذار على يد محضر</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"bailiff-notice","title":"إنذار على يد محضر","cat":"poa","desc":"إنذار رسمي بالوفاء أو الإخلاء يُعلن بواسطة محضر المحكمة.","keywords":"إنذار محضر أعذار وفاء إخلاء تنفيذ فسخ","parties":[{"key":"notifier","label":"المنذر","map":{"name":"notifier_name","capacity":"notifier_capacity","nid":"notifier_nid","address":"notifier_address","phone":"notifier_phone"}},{"key":"notified","label":"المنذر إليه","map":{"name":"notified_name","capacity":"notified_capacity","nid":"notified_nid","address":"notified_address","phone":"notified_phone"}}],"fields":[{"k":"court_office","label":"مكتب المحضر / محكمة","group":"بيانات الإعلان"},{"k":"day_name","label":"يوم التحرير","group":"بيانات الإعلان"},{"k":"date_text","label":"تاريخ التحرير","group":"بيانات الإعلان"},{"k":"notifier_name","label":"اسم المنذر","group":"المنذر"},{"k":"notifier_capacity","label":"صفة المنذر","group":"المنذر"},{"k":"notifier_nid","label":"الرقم القومي للمنذر","group":"المنذر"},{"k":"notifier_address","label":"عنوان المنذر","group":"المنذر"},{"k":"notifier_phone","label":"تليفون المنذر","group":"المنذر"},{"k":"notified_name","label":"اسم المنذر إليه","group":"المنذر إليه"},{"k":"notified_capacity","label":"صفة المنذر إليه","group":"المنذر إليه"},{"k":"notified_nid","label":"الرقم القومي للمنذر إليه","group":"المنذر إليه"},{"k":"notified_address","label":"عنوان المنذر إليه","group":"المنذر إليه"},{"k":"notified_phone","label":"تليفون المنذر إليه","group":"المنذر إليه"},{"k":"subject","label":"موضوع الإنذار","group":"موضوع الإنذار","type":"textarea","wide":true,"ph":"الوفاء بمبلغ / الإخلاء / تنفيذ التزام تعاقدي"},{"k":"facts","label":"وقائع الإنذار","group":"موضوع الإنذار","type":"textarea","wide":true},{"k":"deadline","label":"المهلة الممنوحة","group":"موضوع الإنذار","ph":"خمسة عشر يومًا من تاريخ الإعلان"},{"k":"consequence","label":"ما يترتب على عدم الوفاء","group":"موضوع الإنذار","type":"textarea","wide":true},{"k":"court_city","label":"مدينة المحكمة المختصة","group":"الاختصاص"}],"body":"\n<p class=\"center\"><strong>إنذار رسمي يُعلن على يد محضر</strong></p>\n\n<p>أنا المحضر بمكتب <strong>{{court_office}}</strong>، وبموجب الطلب المقدم إليّ من السيد/ {{notifier_name}}، {{notifier_capacity}}، المقيم في {{notifier_address}}، الحامل للرقم القومي {{notifier_nid}}، وهاتفه {{notifier_phone}}، أُعلن إلى السيد/ {{notified_name}}، {{notified_capacity}}، المقيم في {{notified_address}}، الحامل للرقم القومي {{notified_nid}}، وهاتفه {{notified_phone}}، بما يأتي:</p>\n\n<h2>أولًا: موضوع الإنذار</h2>\n<p>{{subject}}</p>\n\n<h2>ثانيًا: الوقائع</h2>\n<p>{{facts}}</p>\n\n<h2>ثالثًا: المهلة</h2>\n<p>وبناءً على ما تقدم، أُنذره بالوفاء بالتزامه خلال مدة <strong>{{deadline}}</strong> من تاريخ إعلانه بهذا الإنذار.</p>\n\n<h2>رابعًا: ما يترتب على عدم الوفاء</h2>\n<p>{{consequence}}</p>\n<p>وإذ يقرر القانون أن للمتعاقد أن يطالب بعد أعذار المدين بتنفيذ العقد أو بفسخه مع التعويض في الحالتين إن كان له مقتضى، طبقًا للمادة 157 من القانون المدني، وأن الاتفاق على اعتبار العقد مفسوخًا من تلقاء نفسه عند عدم الوفاء لا يعفي من الأعذار إلا إذا اتفق المتعاقدان صراحة على الإعفاء منه، طبقًا للمادة 158 من القانون المدني، فإن هذا الإنذار يُعد أعذارًا رسميًا يقطع الميعاد ويُعمل أثره القانوني من تاريخ إعلانه.</p>\n\n<h2>خامسًا: الاختصاص</h2>\n<p>وفي حالة عدم الوفاء، يلجأ المنذر إلى محاكم <strong>{{court_city}}</strong> المختصة لاتخاذ ما يلزم قانونًا، مع تحميل المنذر إليه المصروفات والأتعاب والتعويض.</p>\n\n<p>وقد حُرر هذا الإنذار بمعرفة المحضر المختص وأُعلن على النحو الثابت بالمحضر، وذلك في يوم <strong>{{day_name}}</strong> الموافق <strong>{{date_text}}</strong>.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">المحضر</span>{{court_office}}</div>\n  <div class=\"sig\"><span class=\"role\">المنذر إليه</span>{{notified_name}}</div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 157 من القانون المدني: وجوب أعذار المدين قبل المطالبة بالتنفيذ أو الفسخ.</li>\n    <li>المادة 158 من القانون المدني: اتفاق الفسخ التلقائي وعدم إعفائه من الأعذار إلا باتفاق صريح.</li>\n    <li>قانون المرافعات المدنية والتجارية: تنظيم إعلان الأوراق الرسمية بواسطة محضري المحاكم وبيانات محضر الإعلان.</li>\n    <li>ملاحظة: يجب مراجعة بيانات المحضر وصحة العنوان قبل الإعلان، وتُحفظ صورة الإعلان للاستناد إليها.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>عريضة معارضة في حكم جنائي — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عريضة معارضة في حكم جنائي</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">عريضة معارضة في حكم جنائي</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"crim-opposition","title":"عريضة معارضة في حكم جنائي","cat":"criminal","desc":"معارضة في حكم غيابي صادر في جنحة خلال عشرة أيام من الإعلان.","keywords":"معارضة حكم غيابي جنحة إعلان عشرة أيام","fields":[{"k":"court_name","label":"المحكمة","group":"بيانات المعارضة"},{"k":"case_no","label":"رقم الدعوى","group":"بيانات المعارضة"},{"k":"case_year","label":"السنة القضائية","group":"بيانات المعارضة"},{"k":"judgment_date","label":"تاريخ الحكم الغيابي","group":"بيانات المعارضة"},{"k":"notification_date","label":"تاريخ إعلان الحكم","group":"بيانات المعارضة"},{"k":"defendant_name","label":"اسم المعارض","group":"الأطراف"},{"k":"defendant_address","label":"عنوان المعارض","group":"الأطراف"},{"k":"judgment_gist","label":"منطوق الحكم الغيابي","group":"موضوع المعارضة","type":"textarea","wide":true},{"k":"grounds","label":"أسباب المعارضة","group":"موضوع المعارضة","type":"textarea","wide":true},{"k":"requests","label":"الطلبات","group":"الطلبات","type":"textarea","wide":true},{"k":"lawyer_name","label":"اسم المحامي","group":"الطلبات"},{"k":"date_text","label":"تاريخ العريضة","group":"الطلبات"}],"body":"\n<p class=\"center\"><strong>عريضة معارضة في حكم غيابي</strong></p>\n\n<p>إلى السيد الأستاذ/ رئيس <strong>{{court_name}}</strong>.</p>\n\n<p><strong>الدعوى رقم {{case_no}} لسنة {{case_year}}</strong> — الحكم الغيابي الصادر بتاريخ {{judgment_date}}، والمُعلن بتاريخ {{notification_date}}.</p>\n\n<h2>أولًا: الأطراف</h2>\n<p><strong>المعارض:</strong> السيد/ {{defendant_name}}، المقيم في {{defendant_address}}.</p>\n\n<h2>ثانيًا: الحكم المعارض فيه</h2>\n<p>{{judgment_gist}}</p>\n\n<h2>ثالثًا: قبول المعارضة شكلًا</h2>\n<p>وحيث إن المادة 398 من قانون الإجراءات الجنائية تقبل المعارضة في الأحكام الغيابية الصادرة في الجنح المعاقب عليها بعقوبة مقيدة للحرية، من المتهم أو من المسئول عن الحقوق المدنية، وذلك خلال العشرة أيام التالية لإعلانه بالحكم الغيابي خلاف ميعاد المسافة القانونية.</p>\n<p>وحيث إن المعارضة أُقيمت خلال هذا الميعاد، فإنها تكون مقبولة شكلًا.</p>\n\n<h2>رابعًا: أسباب المعارضة</h2>\n<p>{{grounds}}</p>\n\n<h2>خامسًا: الطلبات</h2>\n<p>{{requests}}</p>\n<p>ولأجل ذلك يُطلب: قبول المعارضة شكلًا، وفي الموضوع بإلغاء الحكم المعارض فيه وإعادة نظر الدعوى والقضاء ببراءة المعارض، مع إلزام المدعي بالحقوق المدنية بالمصاريف.</p>\n\n<p>مقدمه المحامي/ <strong>{{lawyer_name}}</strong> — بتاريخ {{date_text}}.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">المعارض</span>{{defendant_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المحامي</span>{{lawyer_name}}</div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 398 من قانون الإجراءات الجنائية: المعارضة في الأحكام الغيابية الصادرة في الجنح خلال عشرة أيام من الإعلان.</li>\n    <li>ملاحظة: يجب التحقق من تاريخ الإعلان بدقة قبل حساب الميعاد، لأن فواته يسقط حق المعارضة.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

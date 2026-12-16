@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#0B3D2E">
+<title>تواصل — مكتب ريادة</title>
+<meta name="description" content="بيانات التواصل مع مكتب ريادة ونموذج لإرسال ملخص الحالة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script src="gate.js"></script>
+</head>
+<body data-page="contact">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html" aria-current="page">تواصل</a>
+    </nav>
+  </div>
+</header>
+<section class="hero hero-sm"><div class="inner">
+  <h1>تواصل مع المكتب</h1>
+  <p class="tag">ابعت ملخص حالتك والمستندات المتاحة، وهنرد عليك بخطوة أولى واضحة.</p>
+  <div class="rule"></div>
+</div></section>
+<main class="page">
+  <div class="contact-wrap">
+    <section class="form-panel">
+      <h2>نموذج التواصل</h2>
+      <p class="panel-sub">اكتب البيانات، واضغط الزر — الرسالة تتجهز جاهزة للإرسال على واتساب المكتب.</p>
+      <form id="contactForm">
+        <div class="fields">
+          <div class="field"><label for="c_name">الاسم</label><input id="c_name" name="name" type="text" placeholder="اسمك بالكامل" required></div>
+          <div class="field"><label for="c_phone">التليفون</label><input id="c_phone" name="phone" type="tel" placeholder="01xxxxxxxxx" required></div>
+          <div class="field wide"><label for="c_topic">نوع الموضوع</label>
+            <select id="c_topic" name="topic">
+              <option>استشارة قانونية</option>
+              <option>قضية مدنية</option>
+              <option>قضية جنائية</option>
+              <option>أحوال شخصية</option>
+              <option>قضية عمالية</option>
+              <option>عقارات وشهر عقاري</option>
+              <option>شركات وتجاري</option>
+              <option>مجلس الدولة</option>
+              <option>تراخيص</option>
+              <option>صياغة عقد</option>
+            </select>
+          </div>
+          <div class="field wide"><label for="c_msg">تفاصيل الحالة</label><textarea id="c_msg" name="msg" rows="5" placeholder="اكتب في سطرين: الموضوع، التاريخ، والورق الموجود معاك." required></textarea></div>
+        </div>
+        <div class="row">
+          <button class="btn gold" type="submit">تجهيز الرسالة</button>
+          <button class="btn ghost" type="button" id="copyMsg">نسخ النص</button>
+        </div>
+        <p class="hint" id="contactHint">لا تُرسل بيانات حساسة قبل التحدث مع المكتب.</p>
+      </form>
+    </section>
+    <aside class="office-panel">
+      <h2>بيانات المكتب</h2>
+      <dl class="office-dl">
+        <dt>العنوان</dt><dd data-office="address"></dd>
+        <dt>مواعيد العمل</dt><dd data-office="hours"></dd>
+        <dt>التليفون</dt><dd><a data-office="phoneLink" href="#"><span data-office="phone"></span></a></dd>
+        <dt>واتساب</dt><dd><a data-office="waLink" href="#"><span data-office="wa"></span></a></dd>
+        <dt>الإيميل</dt><dd><a data-office="emailLink" href="#"><span data-office="email"></span></a></dd>
+      </dl>
+      <p class="hint">لو البيانات ناقصة، اكتبها في ملف <code>office.js</code> مرة واحدة وتظهر في الموقع كله.</p>
+    </aside>
+  </div>
+</main><footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
+</footer>
+<script src="office.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>عريضة طعن بالنقض في مادة جنائية — مكتب ريادة</title>
 <meta name="description" content="مكتب ريادة — نماذج عقود وعرائض قانونية مصرية جاهزة للطباعة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <script src="gate.js"></script>
 </head>
@@ -13,14 +15,24 @@
 <header class="topbar">
   <div class="inner">
     <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
-    <nav class="mainnav">
-      <a href="index.html">النماذج</a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
 <main class="page">
-  <div class="crumbs"><a href="index.html">النماذج</a> / <span id="crumbTitle">عريضة طعن بالنقض في مادة جنائية</span></div>
+  <div class="crumbs"><a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a> / <span id="crumbTitle">عريضة طعن بالنقض في مادة جنائية</span></div>
   <section class="form-panel no-print" id="formPanel"></section>
   <div class="doc-actions no-print" style="max-width:820px;margin:0 auto 14px;display:flex;gap:8px;flex-wrap:wrap">
     <button class="btn" type="button" onclick="window.print()">طباعة</button>
@@ -29,9 +41,34 @@
   <article class="doc" id="doc"></article>
 </main>
 <footer class="site-foot">
-  مكتب ريادة — نماذج استرشادية تُراجع مع محامٍ قبل الاستخدام. البيانات تُحفظ في هذا المتصفح فقط، ولا تُرسل إلى أي جهة.
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
 </footer>
 <script>window.TEMPLATES=[{"id":"crim-cassation","title":"عريضة طعن بالنقض في مادة جنائية","cat":"criminal","desc":"طعن بالنقض في حكم نهائي صادر في جناية أو جنحة.","keywords":"نقض محكمة النقض طعن حكم نهائي جناية جنحة أسباب الطعن","fields":[{"k":"appeal_no","label":"رقم الطعن","group":"بيانات الطعن"},{"k":"appeal_year","label":"السنة القضائية","group":"بيانات الطعن"},{"k":"judgment_court","label":"المحكمة التي أصدرت الحكم","group":"بيانات الطعن"},{"k":"judgment_date","label":"تاريخ الحكم المطعون فيه","group":"بيانات الطعن"},{"k":"appellant_name","label":"اسم الطاعن","group":"الأطراف"},{"k":"appellant_address","label":"عنوان الطاعن","group":"الأطراف"},{"k":"judgment_gist","label":"منطوق الحكم المطعون فيه","group":"موضوع الطعن","type":"textarea","wide":true},{"k":"grounds","label":"أسباب الطعن","group":"موضوع الطعن","type":"textarea","wide":true},{"k":"requests","label":"الطلبات","group":"الطلبات","type":"textarea","wide":true},{"k":"lawyer_name","label":"اسم المحامي","group":"الطلبات"},{"k":"date_text","label":"تاريخ العريضة","group":"الطلبات"}],"body":"\n<p class=\"center\"><strong>عريضة طعن بالنقض</strong></p>\n\n<p>إلى السيد الأستاذ/ رئيس محكمة النقض — الدائرة الجنائية.</p>\n\n<p><strong>الطعن رقم {{appeal_no}} لسنة {{appeal_year}}</strong> — الحكم الصادر من {{judgment_court}} بتاريخ {{judgment_date}}.</p>\n\n<h2>أولًا: الطاعن</h2>\n<p>السيد/ {{appellant_name}}، المقيم في {{appellant_address}}.</p>\n\n<h2>ثانيًا: الحكم المطعون فيه</h2>\n<p>{{judgment_gist}}</p>\n\n<h2>ثالثًا: قبول الطعن شكلًا</h2>\n<p>وحيث إن المادة 30 من القانون رقم 57 لسنة 1959 في شأن حالات وإجراءات الطعن أمام محكمة النقض تجيز لكل من النيابة العامة والمحكوم عليه والمسئول عن الحقوق المدنية والمدعي بها الطعن بالنقض في الحكم النهائي الصادر من آخر درجة في مواد الجنايات والجنح، وذلك في الأحوال المقررة قانونًا.</p>\n<p>وحيث إن الطعن مقام في الميعاد ومستوفٍ لأوضاعه الشكلية، فإنه يكون مقبولًا شكلًا.</p>\n\n<h2>رابعًا: أسباب الطعن</h2>\n<p>{{grounds}}</p>\n<p>ويُستند في ذلك إلى الحالات التي يجيز فيها القانون الطعن بالنقض، ومنها أن يكون الحكم المطعون فيه مبنيًا على مخالفة القانون أو على خطأ في تطبيقه أو في تأويله، أو أن يكون قد وقع بطلان في الحكم أو في الإجراءات أثر في الحكم.</p>\n\n<h2>خامسًا: الطلبات</h2>\n<p>{{requests}}</p>\n<p>ولأجل ذلك يُطلب: قبول الطعن شكلًا، وفي الموضوع بنقض الحكم المطعون فيه وإحالة الدعوى إلى محكمة الموضوع لتحكم فيها من جديد هيئة أخرى.</p>\n\n<p>مقدمه المحامي/ <strong>{{lawyer_name}}</strong> — بتاريخ {{date_text}}.</p>\n\n<div class=\"sig-grid\">\n  <div class=\"sig\"><span class=\"role\">الطاعن</span>{{appellant_name}}</div>\n  <div class=\"sig\"><span class=\"role\">المحامي</span>{{lawyer_name}}</div>\n</div>\n\n<div class=\"legal-refs\">\n  <h3>السند القانوني</h3>\n  <ul>\n    <li>المادة 30 من القانون رقم 57 لسنة 1959 بشأن حالات وإجراءات الطعن أمام محكمة النقض: الطعن بالنقض في الأحكام النهائية في مواد الجنايات والجنح وأحواله.</li>\n    <li>ملاحظة: تُراعى مواعيد الطعن وأوضاعه الشكلية وأسباب الطعن المحددة قانونًا، وتُحسب المواعيد من تاريخ الحكم أو إعلانه بحسب الأحوال.</li>\n  </ul>\n</div>"}];</script>
+<script src="office.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

@@ -10,8 +10,8 @@ window.OFFICE = {
 
 /* إعدادات المزامنة بين الأجهزة (تُملأ عند التفعيل) */
 window.SUPABASE = {
-  url: '',
-  anonKey: '',
+  url: 'https://wnmhuoxvzdnnksuuxejy.supabase.co',
+  anonKey: 'sb_publishable_gt1wb3qy42llqcWqtOzTFQ_XjxZrHpd',
   bucket: 'riyada'
 };
 

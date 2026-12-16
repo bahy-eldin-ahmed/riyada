@@ -3,7 +3,7 @@
    الوصول محمي بسياسات RLS على التخزين: كل مستخدم يرى مجلده فقط. */
 (function () {
   'use strict';
-  var CFG = window.SUPABASE || null;
+  function C() { return window.SUPABASE || {}; }
   var LS = 'riyada.sync.session';
   var S = { access: '', refresh: '', email: '', uid: '' };
 
@@ -16,16 +16,16 @@
     try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) { }
   }
 
-  function configured() { return !!(CFG && CFG.url && CFG.anonKey && CFG.bucket); }
+  function configured() { return !!(CFG && C().url && C().anonKey && C().bucket); }
   function isOn() { return !!(S.access && S.uid); }
   function userEmail() { return S.email; }
   function userId() { return S.uid; }
-  function base() { return CFG.url.replace(/\/$/, ''); }
+  function base() { return String(C().url || '').replace(/\/$/, ''); }
 
   function authHeaders(extra) {
     var h = {
-      'apikey': CFG.anonKey,
-      'Authorization': 'Bearer ' + (S.access || CFG.anonKey)
+      'apikey': C().anonKey,
+      'Authorization': 'Bearer ' + (S.access || C().anonKey)
     };
     if (extra) Object.keys(extra).forEach(function (k) { h[k] = extra[k]; });
     return h;
@@ -49,7 +49,7 @@
     if (!configured()) return Promise.reject(new Error('المزامنة غير مهيّأة'));
     return jsonFetch(base() + '/auth/v1/token?grant_type=password', {
       method: 'POST',
-      headers: { 'apikey': CFG.anonKey, 'Content-Type': 'application/json' },
+      headers: { 'apikey': C().anonKey, 'Content-Type': 'application/json' },
       body: JSON.stringify({ email: email, password: pass })
     }).then(function (d) {
       S.access = d.access_token;
@@ -65,7 +65,7 @@
     if (!S.refresh) return Promise.reject(new Error('انتهت الجلسة — سجّل الدخول من جديد'));
     return jsonFetch(base() + '/auth/v1/token?grant_type=refresh_token', {
       method: 'POST',
-      headers: { 'apikey': CFG.anonKey, 'Content-Type': 'application/json' },
+      headers: { 'apikey': C().anonKey, 'Content-Type': 'application/json' },
       body: JSON.stringify({ refresh_token: S.refresh })
     }).then(function (d) {
       S.access = d.access_token; S.refresh = d.refresh_token || S.refresh; save();
@@ -97,7 +97,7 @@
 
   function listRemote() {
     return withAuth(function () {
-      return jsonFetch(base() + '/storage/v1/object/list/' + CFG.bucket, {
+      return jsonFetch(base() + '/storage/v1/object/list/' + C().bucket, {
         method: 'POST',
         headers: authHeaders({ 'Content-Type': 'application/json' }),
         body: JSON.stringify({ prefix: S.uid + '/', limit: 1000, sortBy: { column: 'name', order: 'asc' } })
@@ -108,7 +108,7 @@
   function uploadOne(rec) {
     var path = remotePath(rec);
     return withAuth(function () {
-      return fetch(base() + '/storage/v1/object/' + CFG.bucket + '/' + path.split('/').map(encodeURIComponent).join('/'), {
+      return fetch(base() + '/storage/v1/object/' + C().bucket + '/' + path.split('/').map(encodeURIComponent).join('/'), {
         method: 'POST',
         headers: authHeaders({
           'Content-Type': rec.type || 'application/octet-stream',
@@ -125,7 +125,7 @@
   function downloadOne(row) {
     var path = S.uid + '/' + row.name;
     return withAuth(function () {
-      return fetch(base() + '/storage/v1/object/authenticated/' + CFG.bucket + '/' + path.split('/').map(encodeURIComponent).join('/'), {
+      return fetch(base() + '/storage/v1/object/authenticated/' + C().bucket + '/' + path.split('/').map(encodeURIComponent).join('/'), {
         headers: authHeaders()
       }).then(function (r) {
         if (!r.ok) throw new Error('تعذر تنزيل الملف');

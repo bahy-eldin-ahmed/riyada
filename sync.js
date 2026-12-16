@@ -16,7 +16,7 @@
     try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) { }
   }
 
-  function configured() { return !!(CFG && C().url && C().anonKey && C().bucket); }
+  function configured() { return !!(C().url && C().anonKey && C().bucket); }
   function isOn() { return !!(S.access && S.uid); }
   function userEmail() { return S.email; }
   function userId() { return S.uid; }

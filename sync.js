@@ -1,4 +1,6 @@
-/* مكتب ريادة — مزامنة مكتبة الملفات بين الأجهزة (Supabase: تخزين + جدول بيانات) */
+/* مكتب ريادة — مزامنة مكتبة الملفات بين الأجهزة (Supabase Storage)
+   الملفات تُخزَّن داخل مجلد المستخدم: <user-id>/<id>__<original-name>
+   الوصول محمي بسياسات RLS على التخزين: كل مستخدم يرى مجلده فقط. */
 (function () {
   'use strict';
   var CFG = window.SUPABASE || null;
@@ -14,20 +16,19 @@
     try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) { }
   }
 
-  function configured() {
-    return !!(CFG && CFG.url && CFG.anonKey);
-  }
+  function configured() { return !!(CFG && CFG.url && CFG.anonKey && CFG.bucket); }
   function isOn() { return !!(S.access && S.uid); }
   function userEmail() { return S.email; }
   function userId() { return S.uid; }
-
   function base() { return CFG.url.replace(/\/$/, ''); }
 
-  function authHeaders() {
-    return {
+  function authHeaders(extra) {
+    var h = {
       'apikey': CFG.anonKey,
       'Authorization': 'Bearer ' + (S.access || CFG.anonKey)
     };
+    if (extra) Object.keys(extra).forEach(function (k) { h[k] = extra[k]; });
+    return h;
   }
 
   function jsonFetch(url, opts) {
@@ -36,7 +37,7 @@
         var body = null;
         try { body = t ? JSON.parse(t) : null; } catch (e) { body = t; }
         if (!r.ok) {
-          var msg = (body && (body.error_description || body.msg || body.message || body.error)) || ('خطأ ' + r.status);
+          var msg = (body && (body.error_description || body.message || body.msg || body.error)) || ('خطأ ' + r.status);
           throw new Error(msg);
         }
         return body;
@@ -61,7 +62,7 @@
   }
 
   function refreshToken() {
-    if (!S.refresh) return Promise.reject(new Error('انتهت الجلسة'));
+    if (!S.refresh) return Promise.reject(new Error('انتهت الجلسة — سجّل الدخول من جديد'));
     return jsonFetch(base() + '/auth/v1/token?grant_type=refresh_token', {
       method: 'POST',
       headers: { 'apikey': CFG.anonKey, 'Content-Type': 'application/json' },
@@ -74,7 +75,8 @@
 
   function withAuth(fn) {
     return fn().catch(function (e) {
-      if (/jwt|token|expired|انتهت/i.test(e && e.message || '')) {
+      var m = (e && e.message) || '';
+      if (/jwt|token|expired|انتهت|401/i.test(m)) {
         return refreshToken().then(fn);
       }
       throw e;
@@ -86,88 +88,96 @@
     save();
   }
 
+  function safeName(name) {
+    return String(name || 'file').replace(/[\\/#?%*:|"<>]+/g, '_').slice(0, 120);
+  }
+  function remotePath(rec) {
+    return S.uid + '/' + rec.id + '__' + safeName(rec.name);
+  }
+
   function listRemote() {
     return withAuth(function () {
-      return jsonFetch(base() + '/rest/v1/office_files?select=*&order=created_at.desc', { headers: authHeaders() });
+      return jsonFetch(base() + '/storage/v1/object/list/' + CFG.bucket, {
+        method: 'POST',
+        headers: authHeaders({ 'Content-Type': 'application/json' }),
+        body: JSON.stringify({ prefix: S.uid + '/', limit: 1000, sortBy: { column: 'name', order: 'asc' } })
+      });
     });
   }
 
   function uploadOne(rec) {
-    var path = S.uid + '/' + rec.id + '-' + (rec.name || 'file').replace(/[^\w\u0600-\u06FF.\-]+/g, '_');
+    var path = remotePath(rec);
     return withAuth(function () {
-      return fetch(base() + '/storage/v1/object/' + CFG.bucket + '/' + encodeURI(path), {
+      return fetch(base() + '/storage/v1/object/' + CFG.bucket + '/' + path.split('/').map(encodeURIComponent).join('/'), {
         method: 'POST',
-        headers: Object.assign({}, authHeaders(), {
+        headers: authHeaders({
           'Content-Type': rec.type || 'application/octet-stream',
-          'x-upsert': 'true'
+          'x-upsert': 'true',
+          'cache-control': '3600'
         }),
         body: rec.blob
       }).then(function (r) {
         if (!r.ok) return r.text().then(function (t) { throw new Error(t || ('فشل الرفع ' + r.status)); });
       });
-    }).then(function () {
-      return withAuth(function () {
-        return jsonFetch(base() + '/rest/v1/office_files', {
-          method: 'POST',
-          headers: Object.assign({}, authHeaders(), {
-            'Content-Type': 'application/json',
-            'Prefer': 'resolution=merge-duplicates'
-          }),
-          body: JSON.stringify([{
-            id: rec.id, name: rec.name, mime: rec.type || '', size: rec.size || 0,
-            path: path, owner: S.uid
-          }])
-        });
-      });
     });
   }
 
   function downloadOne(row) {
+    var path = S.uid + '/' + row.name;
     return withAuth(function () {
-      return fetch(base() + '/storage/v1/object/authenticated/' + CFG.bucket + '/' + encodeURI(row.path), {
+      return fetch(base() + '/storage/v1/object/authenticated/' + CFG.bucket + '/' + path.split('/').map(encodeURIComponent).join('/'), {
         headers: authHeaders()
       }).then(function (r) {
-        if (!r.ok) throw new Error('تعذر تنزيل ' + row.name);
+        if (!r.ok) throw new Error('تعذر تنزيل الملف');
         return r.blob();
       });
     });
   }
 
-  /* public API */
   function pushAll(files) {
     if (!isOn()) return Promise.resolve();
     var pending = (files || []).filter(function (f) { return !f.synced; });
-    var chain = Promise.resolve();
+    var chain = Promise.resolve(), ok = 0, fail = 0;
     pending.forEach(function (f) {
       chain = chain.then(function () {
         return uploadOne(f).then(function () {
-          f.synced = true;
-          return window.RiyadaStore ? window.RiyadaStore.markSynced(f.id) : null;
-        }).catch(function () { });
+          ok++;
+          return window.RiyadaStore.markSynced(f.id);
+        }).catch(function () { fail++; });
       });
     });
-    return chain;
+    return chain.then(function () { return { ok: ok, fail: fail }; });
   }
 
   function pullAll() {
-    if (!isOn()) return Promise.resolve();
+    if (!isOn()) return Promise.resolve(0);
     return listRemote().then(function (rows) {
       return window.RiyadaStore.all().then(function (local) {
         var have = {};
         local.forEach(function (f) { have[f.id] = true; });
-        var chain = Promise.resolve();
+        var chain = Promise.resolve(), added = 0;
         (rows || []).forEach(function (row) {
-          if (have[row.id]) return;
+          if (!row || !row.name || /\/$/.test(row.name)) return;
+          var parts = row.name.split('__');
+          var id = parts[0];
+          var name = parts.slice(1).join('__') || row.name;
+          if (!id || have[id]) return;
           chain = chain.then(function () {
             return downloadOne(row).then(function (blob) {
+              added++;
               return window.RiyadaStore.put({
-                id: row.id, name: row.name, type: row.mime || blob.type, size: row.size || blob.size,
-                ts: Date.parse(row.created_at) || Date.now(), blob: blob, synced: true
+                id: id,
+                name: name,
+                type: (row.metadata && row.metadata.mimetype) || blob.type || '',
+                size: (row.metadata && row.metadata.size) || blob.size || 0,
+                ts: Date.parse(row.created_at || row.updated_at) || Date.now(),
+                blob: blob,
+                synced: true
               });
             }).catch(function () { });
           });
         });
-        return chain;
+        return chain.then(function () { return added; });
       });
     });
   }

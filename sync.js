@@ -88,28 +88,39 @@
     save();
   }
 
-  function safeName(name) {
-    var n = String(name || 'file').slice(0, 120);
-    try { return encodeURIComponent(n).replace(/%/g, '~'); } catch (e) { return 'file'; }
-  }
-  function remotePath(rec) {
-    return S.uid + '/' + rec.id + '__' + safeName(rec.name);
+  var MANIFEST = '_manifest.json';
+
+  function objPath(rec) { return S.uid + '/' + rec.id; }
+  function manifestUrl() {
+    return base() + '/storage/v1/object/authenticated/' + C().bucket + '/' + S.uid + '/' + MANIFEST;
   }
 
-  function listRemote() {
+  function getManifest() {
     return withAuth(function () {
-      return jsonFetch(base() + '/storage/v1/object/list/' + C().bucket, {
+      return fetch(manifestUrl() + '?t=' + Date.now(), { headers: authHeaders() }).then(function (r) {
+        if (r.status === 404 || r.status === 400) return {};
+        if (!r.ok) return {};
+        return r.json().catch(function () { return {}; });
+      });
+    }).catch(function () { return {}; });
+  }
+
+  function putManifest(map) {
+    var body = new Blob([JSON.stringify(map)], { type: 'application/json' });
+    return withAuth(function () {
+      return fetch(base() + '/storage/v1/object/' + C().bucket + '/' + S.uid + '/' + MANIFEST, {
         method: 'POST',
-        headers: authHeaders({ 'Content-Type': 'application/json' }),
-        body: JSON.stringify({ prefix: S.uid + '/', limit: 1000, sortBy: { column: 'name', order: 'asc' } })
+        headers: authHeaders({ 'Content-Type': 'application/json', 'x-upsert': 'true' }),
+        body: body
+      }).then(function (r) {
+        if (!r.ok) return r.text().then(function (t) { throw new Error(t || ('فشل حفظ الفهرس ' + r.status)); });
       });
     });
   }
 
   function uploadOne(rec) {
-    var path = remotePath(rec);
     return withAuth(function () {
-      return fetch(base() + '/storage/v1/object/' + C().bucket + '/' + path.split('/').map(encodeURIComponent).join('/'), {
+      return fetch(base() + '/storage/v1/object/' + C().bucket + '/' + objPath(rec), {
         method: 'POST',
         headers: authHeaders({
           'Content-Type': rec.type || 'application/octet-stream',
@@ -123,10 +134,9 @@
     });
   }
 
-  function downloadOne(row) {
-    var path = S.uid + '/' + row.name;
+  function downloadOne(id) {
     return withAuth(function () {
-      return fetch(base() + '/storage/v1/object/authenticated/' + C().bucket + '/' + path.split('/').map(encodeURIComponent).join('/'), {
+      return fetch(base() + '/storage/v1/object/authenticated/' + C().bucket + '/' + S.uid + '/' + id, {
         headers: authHeaders()
       }).then(function (r) {
         if (!r.ok) throw new Error('تعذر تنزيل الملف');
@@ -136,9 +146,11 @@
   }
 
   function pushAll(files) {
-    if (!isOn()) return Promise.resolve();
+    if (!isOn()) return Promise.resolve({ ok: 0, fail: 0 });
     var pending = (files || []).filter(function (f) { return !f.synced; });
-    var chain = Promise.resolve(), ok = 0, fail = 0;
+    if (!pending.length) return Promise.resolve({ ok: 0, fail: 0 });
+    var ok = 0, fail = 0;
+    var chain = Promise.resolve();
     pending.forEach(function (f) {
       chain = chain.then(function () {
         return uploadOne(f).then(function () {
@@ -147,32 +159,39 @@
         }).catch(function () { fail++; });
       });
     });
-    return chain.then(function () { return { ok: ok, fail: fail }; });
+    return chain.then(function () {
+      return getManifest();
+    }).then(function (map) {
+      map = map || {};
+      (files || []).forEach(function (f) {
+        if (!f.synced && !map[f.id]) return;
+        map[f.id] = { name: f.name, type: f.type || '', size: f.size || 0, ts: f.ts || Date.now() };
+      });
+      return putManifest(map);
+    }).then(function () { return { ok: ok, fail: fail }; });
   }
 
   function pullAll() {
     if (!isOn()) return Promise.resolve(0);
-    return listRemote().then(function (rows) {
+    return getManifest().then(function (map) {
+      var ids = Object.keys(map || {});
+      if (!ids.length) return 0;
       return window.RiyadaStore.all().then(function (local) {
         var have = {};
         local.forEach(function (f) { have[f.id] = true; });
         var chain = Promise.resolve(), added = 0;
-        (rows || []).forEach(function (row) {
-          if (!row || !row.name || /\/$/.test(row.name)) return;
-          var parts = row.name.split('__');
-          var id = parts[0];
-          var name = parts.slice(1).join('__') || row.name;
-          try { name = decodeURIComponent(name.replace(/~/g, '%')); } catch (e) { }
-          if (!id || have[id]) return;
+        ids.forEach(function (id) {
+          if (have[id]) return;
+          var meta = map[id] || {};
           chain = chain.then(function () {
-            return downloadOne(row).then(function (blob) {
+            return downloadOne(id).then(function (blob) {
               added++;
               return window.RiyadaStore.put({
                 id: id,
-                name: name,
-                type: (row.metadata && row.metadata.mimetype) || blob.type || '',
-                size: (row.metadata && row.metadata.size) || blob.size || 0,
-                ts: Date.parse(row.created_at || row.updated_at) || Date.now(),
+                name: meta.name || id,
+                type: meta.type || blob.type || '',
+                size: meta.size || blob.size || 0,
+                ts: meta.ts || Date.now(),
                 blob: blob,
                 synced: true
               });

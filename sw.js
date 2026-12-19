@@ -1,8 +1,9 @@
 /* مكتب ريادة — service worker (شبكة أولًا، وكاش للعمل بدون إنترنت) */
-const CACHE = 'riyada-v3';
+const CACHE = 'riyada-v4';
 const SHELL = [
   './', './index.html', './app.html', './templates.html', './services.html', './contact.html',
-  './about.html', './clients.html', './style.css', './site.js', './app.js', './sync.js',
+  './about.html', './clients.html', './search.html', './search-index.json',
+  './style.css', './site.js', './app.js', './sync.js',
   './office.js', './gate.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png'
 ];

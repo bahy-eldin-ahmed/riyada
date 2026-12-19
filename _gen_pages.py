@@ -4,11 +4,10 @@ import re, os, json, subprocess
 from _gen_common import page, write, read, parse_cards, related, ROOT
 from _gen_services import SERVICES, build_services
 
-old_index = read("index.html")
-cards = parse_cards(old_index)
+main_tpl = read("_build/tpl_sections.html")
+cards = parse_cards(main_tpl)
 
 # ---------------------------------------------------------------- templates
-main_tpl = old_index.split('<main class="page">', 1)[1].split("</main>", 1)[0]
 N_CARDS = len(cards)
 N_SECTIONS = len(set(re.findall(r'<h2>([^<]+)</h2>', main_tpl)))
 tpl_body = """<section class="hero hero-sm"><div class="inner">
@@ -54,7 +53,7 @@ home = """<section class="hero hero-home">
       </div>
       <div class="hero-card">
         <h3>ابحث عن نموذجك</h3>
-        <form action="templates.html" method="get" class="searchbox home-search">
+        <form action="search.html" method="get" class="searchbox home-search">
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg></span>
           <input type="search" name="q" placeholder="بيع، إيجار، نفقة، نقض، ترخيص…" aria-label="بحث في النماذج">
         </form>
@@ -216,6 +215,8 @@ for fn in sorted(os.listdir(ROOT)):
     html = read(fn)
     for k, v in NAVMAP.items():
         html = html.replace(k, v)
+    # remove duplicate print toolbar
+    html = re.sub(r'\s*<div class="doc-actions no-print"[^>]*>.*?</div>', '', html, flags=re.S)
     # add manifest + icons in head
     if 'rel="manifest"' not in html:
         html = html.replace('<link rel="stylesheet" href="style.css">',

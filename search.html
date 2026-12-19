@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#0B3D2E">
+<title>بحث — مكتب ريادة</title>
+<meta name="description" content="ابحث في نماذج العقود وخدمات مكتب ريادة.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script src="gate.js"></script>
+</head>
+<body data-page="search">
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="mark">ر</span><span>مكتب ريادة</span></a>
+    <button class="navtoggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="mainnav" id="mainnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+  </div>
+</header>
+<section class="hero hero-sm"><div class="inner">
+  <h1>ابحث في الموقع</h1>
+  <p class="tag">ابحث في النماذج والخدمات معًا: بيع، إيجار، نفقة، نقض، ترخيص، مجلس الدولة…</p>
+  <div class="rule"></div>
+  <div class="searchbox">
+    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg></span>
+    <input id="q" type="search" placeholder="اكتب كلمة: بيع، إيجار، نفقة…" aria-label="بحث" autocomplete="off">
+  </div>
+  <p class="searchhint" id="hint"></p>
+</div></section>
+<main class="page">
+  <div id="results"></div>
+</main>
+<script>
+(function () {
+  var input = document.getElementById('q');
+  var box = document.getElementById('results');
+  var hint = document.getElementById('hint');
+  var DATA = null;
+  function norm(s) {
+    return String(s || '').replace(/[\u064B-\u0652\u0640]/g, '')
+      .replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
+      .replace(/\s+/g, ' ').trim().toLowerCase();
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function render(q) {
+    if (!DATA) return;
+    var nq = norm(q);
+    var rows = DATA.filter(function (it) {
+      if (!nq) return it.k === 'خدمة';
+      return norm(it.title + ' ' + it.desc).indexOf(nq) !== -1;
+    });
+    if (!nq) hint.textContent = 'أقسام الخدمات — أو اكتب كلمة للبحث في النماذج والخدمات';
+    else hint.textContent = rows.length ? (rows.length + ' نتيجة') : 'لا نتائج';
+    if (!rows.length) {
+      box.innerHTML = '<div class="empty-state">لا يوجد نتائج مطابقة. جرّب كلمة أقصر، أو <a href="templates.html">تصفح كل النماذج</a>.</div>';
+      return;
+    }
+    var groups = {};
+    rows.forEach(function (r) { (groups[r.k] = groups[r.k] || []).push(r); });
+    var html = '';
+    ['خدمة', 'نموذج'].forEach(function (k) {
+      if (!groups[k]) return;
+      html += '<section class="section"><div class="section-head"><h2>' + k + '</h2><span class="count">' +
+        groups[k].length + '</span></div><div class="grid">';
+      groups[k].forEach(function (r) {
+        html += '<a class="card" href="' + esc(r.url) + '"><h3 class="t">' + esc(r.title) +
+          '</h3><p class="d">' + esc(r.desc) + '</p><span class="go">فتح ←</span></a>';
+      });
+      html += '</div></section>';
+    });
+    box.innerHTML = html;
+  }
+  fetch('search-index.json').then(function (r) { return r.json(); }).then(function (d) {
+    DATA = d;
+    var q = '';
+    try { q = new URLSearchParams(location.search).get('q') || ''; } catch (e) { }
+    input.value = q;
+    render(q);
+  }).catch(function () {
+    box.innerHTML = '<div class="empty-state">تعذر تحميل فهرس البحث.</div>';
+  });
+  input.addEventListener('input', function () { render(input.value); });
+})();
+</script><footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-col">
+      <p class="foot-brand"><span class="mark">ر</span> مكتب ريادة</p>
+      <p class="foot-tag">محاماة واستشارات قانونية — نماذج عقود وعرائض، ومتابعة قضايا.</p>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">الموقع</p>
+      <a href="services.html">الخدمات</a>
+      <a href="templates.html">النماذج</a>
+      <a href="app.html">التطبيق</a>
+      <a href="clients.html">العملاء</a>
+      <a href="contact.html">تواصل</a>
+    </div>
+    <div class="foot-col">
+      <p class="foot-head">بيانات المكتب</p>
+      <p data-office="address" class="office-line"></p>
+      <p data-office="hours" class="office-line"></p>
+      <p class="office-line"><a data-office="phoneLink" href="contact.html"><span data-office="phone"></span></a></p>
+      <p class="office-line"><a data-office="emailLink" href="contact.html"><span data-office="email"></span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© <span id="year">2026</span> مكتب ريادة. كل الحقوق محفوظة.</span>
+    <span class="foot-note">النماذج استرشادية تُراجع مع محامٍ قبل الاستخدام.</span>
+  </div>
+</footer>
+<script src="office.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

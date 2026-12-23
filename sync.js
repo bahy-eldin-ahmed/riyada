@@ -76,7 +76,7 @@
   function withAuth(fn) {
     return fn().catch(function (e) {
       var m = (e && e.message) || '';
-      if (/jwt|token|expired|انتهت|401/i.test(m)) {
+      if (/jwt|token|expire|exp claim|claim timestamp|unauthor|forbidden|انتهت|40[13]/i.test(m)) {
         return refreshToken().then(fn);
       }
       throw e;

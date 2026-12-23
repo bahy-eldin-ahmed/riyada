@@ -170,7 +170,7 @@ contact = """<section class="hero hero-sm"><div class="inner">
         <dt>واتساب</dt><dd><a data-office="waLink" href="#"><span data-office="wa"></span></a></dd>
         <dt>الإيميل</dt><dd><a data-office="emailLink" href="#"><span data-office="email"></span></a></dd>
       </dl>
-      <p class="hint">لو البيانات ناقصة، اكتبها في ملف <code>office.js</code> مرة واحدة وتظهر في الموقع كله.</p>
+      <p class="hint" id="officeFallback">للاستفسار السريع، اكتب بياناتك في النموذج المجاور وهنرد عليك في أقرب وقت.</p>
     </aside>
   </div>
 </main>"""

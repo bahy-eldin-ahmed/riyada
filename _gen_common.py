@@ -51,6 +51,8 @@ FOOT = """<footer class="site-foot">
     <div class="foot-col">
       <p class="foot-head">الموقع</p>
       <a href="services.html">الخدمات</a>
+      <a href="search.html">بحث</a>
+      <a href="about.html">عن المكتب</a>
       <a href="templates.html">النماذج</a>
       <a href="app.html">التطبيق</a>
       <a href="clients.html">العملاء</a>
